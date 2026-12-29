@@ -5,3 +5,16 @@ services:
       - ./index.html:/usr/share/nginx/html/index.html:ro
     expose:
       - "80"
+    networks:
+      - easypanel
+    labels:
+      - "traefik.enable=true"
+      - "traefik.docker.network=easypanel"
+      - "traefik.http.routers.fiadosoamanha-site.rule=Host(`fiadosoamanha.jameson.tec.br`)"
+      - "traefik.http.routers.fiadosoamanha-site.entrypoints=websecure"
+      - "traefik.http.routers.fiadosoamanha-site.tls.certresolver=letsencrypt"
+      - "traefik.http.services.fiadosoamanha-site.loadbalancer.server.port=80"
+
+networks:
+  easypanel:
+    external: true
