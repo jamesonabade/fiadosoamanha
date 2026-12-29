@@ -1,0 +1,7 @@
+services:
+  fiadosoamanha:
+    image: nginx:alpine
+    volumes:
+      - ./index.html:/usr/share/nginx/html/index.html:ro
+    expose:
+      - "80"
