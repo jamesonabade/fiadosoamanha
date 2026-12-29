@@ -101,7 +101,7 @@
     border:1.5px solid var(--border); border-radius:12px; background:#fbfdfb;
     color:var(--ink); resize:vertical; min-height:150px;
   }
-  .acoes{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:14px}
+  .acoes{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:16px} .acoes button,.acoes .btn{min-height:60px;font-size:18px;display:flex;align-items:center;justify-content:center;gap:8px}
   @media (max-width:480px){ .acoes{grid-template-columns:1fr} }
   button,.btn{
     display:block; width:100%; text-align:center; font:inherit; font-weight:700;
@@ -127,15 +127,11 @@
   .cta .btn:hover,.cta .btn:focus{background:var(--green-dark)}
   footer{color:var(--muted); font-size:14px; text-align:center; padding:8px 12px 0}
 
-  /* ===== Visual profissional VDC ===== */
+  /* ===== Visual profissional ===== */
   :root{--blue:#0b5fa5;--blue-dark:#083f6e;--green:#0e9f4e;--green-dark:#0b7a3c;--ink:#10222e;--muted:#51626e;--border:#d7e3ea;--bg:#eef4f7}
   body{background:linear-gradient(180deg,#e8f3f8 0,#eef4f7 320px,#f6f9f7 100%)}
   .wrap{max-width:720px;padding:0 16px 56px}
-  .topbar{display:flex;align-items:center;gap:12px;padding:18px 2px 14px}
-  .logo{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--blue),var(--green));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;letter-spacing:.02em;box-shadow:0 6px 16px rgba(11,95,165,.28);flex:0 0 auto}
-  .brand{line-height:1.15}
-  .brand strong{font-size:19px;display:block}
-  .brand span{font-size:13px;color:var(--muted)}
+  .wrap{padding-top:18px}
   .hero{background:linear-gradient(135deg,var(--blue-dark),var(--blue) 55%,var(--green-dark));color:#fff;border-radius:24px;padding:28px 24px 24px;margin-bottom:18px;box-shadow:0 14px 34px rgba(8,63,110,.25)}
   .hero .badge{background:rgba(255,255,255,.18);color:#fff}
   .hero h1{color:#fff;font-size:34px;margin:14px 0 10px}
@@ -179,15 +175,11 @@
   .pix-box canvas{width:240px;height:240px;max-width:100%;background:#fff;border-radius:12px;padding:8px}
   .pix-copia{word-break:break-all;font-size:13px;color:var(--muted);background:#fff;border:1px dashed var(--border);border-radius:10px;padding:10px;margin:12px 0;text-align:left}
   .btn-regenerar{background:#eef4f7;color:var(--blue-dark);border:1.5px solid var(--border);box-shadow:none;margin-top:12px}
-  .salvo{font-size:13px;color:var(--muted);margin-top:10px;text-align:center}
+  #mensagem-card{display:block} .acoes{display:grid} .salvo{font-size:13px;color:var(--muted);margin-top:10px;text-align:center}
 </style>
 </head>
 <body>
 <main class="wrap">
-  <div class="topbar">
-    <div class="logo" aria-hidden="true">VDC</div>
-    <div class="brand"><strong>VDC Informática</strong><span>Ferramentas gratuitas para o seu negócio</span></div>
-  </div>
   <header class="hero">
     <span class="badge">Ferramenta gratuita</span>
     <h1>Calculadora de fiado atrasado</h1>
@@ -229,7 +221,7 @@
       <input id="chavepix" type="text" autocomplete="off" placeholder="CPF, e-mail, telefone ou chave aleatória">
 
       <label for="recebedor"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>Nome do recebedor Pix <span class="hint">(opcional)</span></label>
-      <input id="recebedor" type="text" autocomplete="off" placeholder="Ex.: VDC Informatica">
+      <input id="recebedor" type="text" autocomplete="off" placeholder="Ex.: João Silva">
 
       <p class="erro" id="erro" role="alert"></p>
 
@@ -243,11 +235,11 @@
     </form>
   </section>
 
-  <section class="card" id="mensagem-card" aria-label="Mensagem de cobrança" hidden>
+  <section class="card" id="mensagem-card" aria-label="Mensagem de cobrança">
     <h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a8 8 0 0 1-8 8H4l-1 1V12a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8z"/></svg>Mensagem pronta para enviar</h2>
     <p>Confira o texto, ajuste se quiser e copie ou abra direto no WhatsApp.</p>
     <label for="mensagem" class="hint">Texto da cobrança</label>
-    <textarea id="mensagem"></textarea>
+    <textarea id="mensagem" placeholder="Preencha o valor e a data de vencimento acima — a mensagem de cobrança aparece aqui, pronta para copiar ou enviar no WhatsApp."></textarea>
     <div class="acoes">
       <button type="button" class="btn-copiar" id="copiar"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar mensagem</button>
       <a class="btn btn-whats" id="whats" href="https://wa.me/?text=" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg>Abrir no WhatsApp</a>
@@ -315,7 +307,7 @@
         <a class="btn" href="https://pay.kiwify.com.br/RryAnBT" target="_blank" rel="noopener">Quero o Completo</a>
       </div>
       <div style="background:rgba(255,255,255,.08);border-radius:12px;padding:16px">
-        <strong>Premium</strong> — completo + bônus modelos de cobrança e suporte por e-mail
+        <strong>Premium</strong> — completo + bônus modelos de cobrança + atualizações da planilha por 1 ano
         <p class="preco">R$ 29,90 <span class="hint" style="color:#cfe0d4">· pagamento único</span></p>
         <a class="btn" href="https://pay.kiwify.com.br/vbPoLLP" target="_blank" rel="noopener">Quero o Premium</a>
       </div>
@@ -323,7 +315,7 @@
     <p class="garantia">Acesso imediato após a compra · 7 dias de garantia</p>
   </section>
 
-  <footer>VDC Informática · Calculadora gratuita para pequenos negócios. Confira os valores combinados com o cliente antes de cobrar.</footer>
+  <footer>Calculadora gratuita para pequenos negócios. Confira os valores combinados com o cliente antes de cobrar.<br>Fale conosco: <a href="mailto:suporte@jameson.tec.br">suporte@jameson.tec.br</a></footer>
 </main>
 
 <script>
@@ -546,7 +538,7 @@ function qrMatrix(texto) {
   function formatarData(iso) { var p = iso.split("-"); return p[2] + "/" + p[1] + "/" + p[0]; }
   function mostrarErro(msg) {
     erroEl.textContent = msg; erroEl.classList.add("visivel");
-    resultadoEl.classList.remove("visivel"); mensagemCard.hidden = true;
+    resultadoEl.classList.remove("visivel");
   }
   function ajustarTextarea() {
     mensagemEl.style.height = "auto";
@@ -610,7 +602,7 @@ function qrMatrix(texto) {
   }
 
   // ---- localStorage ----
-  var CHAVE_LS = "calculadora-fiado-vdc";
+  var CHAVE_LS = "calculadora-fiado";
   function salvar() {
     try {
       var dados = { mensagem: mensagemEl.value, mensagemManual: mensagemManual };
@@ -636,7 +628,6 @@ function qrMatrix(texto) {
     if (!valorEl.value.trim() && !vencimento) {
       erroEl.classList.remove("visivel");
       resultadoEl.classList.remove("visivel");
-      mensagemCard.hidden = true;
       salvar();
       return;
     }
