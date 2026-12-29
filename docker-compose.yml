@@ -11,8 +11,8 @@ services:
       - "traefik.enable=true"
       - "traefik.docker.network=easypanel"
       - "traefik.http.routers.fiadosoamanha-site.rule=Host(`fiadosoamanha.jameson.tec.br`)"
-      - "traefik.http.routers.fiadosoamanha-site.entrypoints=websecure"
-      - "traefik.http.routers.fiadosoamanha-site.tls.certresolver=letsencrypt"
+      - "traefik.http.routers.fiadosoamanha-site.entrypoints=https"
+      - "traefik.http.routers.fiadosoamanha-site.tls=true"
       - "traefik.http.services.fiadosoamanha-site.loadbalancer.server.port=80"
 
 networks:
