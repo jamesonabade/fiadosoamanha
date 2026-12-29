@@ -2,18 +2,18 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="google-site-verification" content="5uk9IT4t0QVmsXDDpdWDHl495wMgGFITZZM2IejI6OA">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Calculadora de Fiado Atrasado — Total Atualizado e Mensagem de Cobrança</title>
-<meta name="description" content="Calcule os dias de atraso, multa e juros do fiado vencido, veja o total atualizado e gere uma mensagem de cobrança educada pronta para copiar e enviar no WhatsApp. Grátis.">
+<meta name="description" content="Calcule os dias de atraso, multa e juros do valor vencido, veja o total atualizado e gere uma mensagem de cobrança educada pronta para copiar e enviar no WhatsApp. Grátis.">
 <meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="5uk9IT4t0QVmsXDDpdWDHl495wMgGFITZZM2IejI6OA">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Calculadora de Fiado Atrasado">
-<meta property="og:description" content="Descubra o total atualizado do fiado vencido e gere uma mensagem de cobrança educada pronta para o WhatsApp.">
+<meta property="og:description" content="Descubra o total atualizado do valor vencido e gere uma mensagem de cobrança educada pronta para o WhatsApp.">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Calculadora de Fiado Atrasado">
-<meta name="twitter:description" content="Calcule multa, juros e dias de atraso do fiado e gere a mensagem de cobrança pronta para copiar.">
+<meta name="twitter:description" content="Calcule multa, juros e dias de atraso do débito e gere a mensagem de cobrança pronta para copiar.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -165,6 +165,18 @@
   .cta .btn{background:linear-gradient(135deg,#ffb020,#f59e0b);color:#231a00}
   .cta .btn:hover{background:#f59e0b}
   .garantia{font-size:13.5px;color:#bfe0f2;margin-top:12px;text-align:center}
+
+  .ico{width:20px;height:20px;vertical-align:-4px;margin-right:7px;flex:0 0 auto}
+  label .ico{color:var(--blue)}
+  button .ico,.btn .ico{vertical-align:-5px}
+  .trust .ico{width:16px;height:16px;vertical-align:-3px;margin-right:5px}
+  textarea{overflow:hidden}
+  .pix-box{display:none;margin-top:18px;background:#f2fbf6;border:1.5px solid #bfe3cf;border-radius:16px;padding:18px;text-align:center}
+  .pix-box.visivel{display:block}
+  .pix-box canvas{width:240px;height:240px;max-width:100%;background:#fff;border-radius:12px;padding:8px}
+  .pix-copia{word-break:break-all;font-size:13px;color:var(--muted);background:#fff;border:1px dashed var(--border);border-radius:10px;padding:10px;margin:12px 0;text-align:left}
+  .btn-regenerar{background:#eef4f7;color:var(--blue-dark);border:1.5px solid var(--border);box-shadow:none;margin-top:12px}
+  .salvo{font-size:13px;color:var(--muted);margin-top:10px;text-align:center}
 </style>
 </head>
 <body>
@@ -176,8 +188,8 @@
   <header class="hero">
     <span class="badge">Ferramenta gratuita</span>
     <h1>Calculadora de fiado atrasado</h1>
-    <p class="sub">Descubra quantos dias o fiado está vencido, o total atualizado com multa e juros combinados e gere uma mensagem de cobrança educada, pronta para copiar e enviar no WhatsApp.</p>
-    <div class="trust"><span>✓ Grátis, sem cadastro</span><span>✓ Funciona no celular</span><span>✓ Mensagem pronta</span></div>
+    <p class="sub">Descubra quantos dias o débito está vencido, o total atualizado com multa e juros combinados e gere uma mensagem de cobrança educada, pronta para copiar e enviar no WhatsApp.</p>
+    <div class="trust"><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Grátis, sem cadastro</span><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Funciona no celular</span><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a8 8 0 0 1-8 8H4l-1 1V12a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8z"/></svg>Mensagem pronta</span></div>
   </header>
   <div class="steps" aria-label="Como usar">
     <div class="step"><b>1</b><span>Informe valor e vencimento</span></div>
@@ -187,25 +199,34 @@
 
   <section class="card" aria-label="Calculadora">
     <form id="form" novalidate>
-      <label for="nome">Nome do cliente <span class="hint">(opcional)</span></label>
+      <label for="nome"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>Nome do cliente <span class="hint">(opcional)</span></label>
       <input id="nome" type="text" autocomplete="off" placeholder="Ex.: Maria">
 
-      <label for="valor">Valor original (R$)</label>
+      <label for="telefone"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Telefone do cliente (WhatsApp) <span class="hint">(opcional, com DDD)</span></label>
+      <input id="telefone" type="tel" inputmode="tel" autocomplete="off" placeholder="Ex.: (77) 99999-9999">
+
+      <label for="valor"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/></svg>Valor original (R$)</label>
       <input id="valor" type="text" inputmode="decimal" autocomplete="off" placeholder="Ex.: 200,00">
 
-      <label for="vencimento">Data de vencimento</label>
+      <label for="vencimento"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Data de vencimento</label>
       <input id="vencimento" type="date">
 
       <div class="grid">
         <div>
-          <label for="multa">Multa (%) <span class="hint">(opcional)</span></label>
+          <label for="multa"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg>Multa (%) <span class="hint">(opcional)</span></label>
           <input id="multa" type="text" inputmode="decimal" autocomplete="off" placeholder="Ex.: 2">
         </div>
         <div>
-          <label for="juros">Juros ao mês (%) <span class="hint">(opcional)</span></label>
+          <label for="juros"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg>Juros ao mês (%) <span class="hint">(opcional)</span></label>
           <input id="juros" type="text" inputmode="decimal" autocomplete="off" placeholder="Ex.: 1">
         </div>
       </div>
+
+      <label for="chavepix"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l7 7-7 7-7-7z" opacity=".55"/><path d="M12 8l7 7-7 7-7-7z"/></svg>Sua chave Pix <span class="hint">(opcional, para gerar o QR Code)</span></label>
+      <input id="chavepix" type="text" autocomplete="off" placeholder="CPF, e-mail, telefone ou chave aleatória">
+
+      <label for="recebedor"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>Nome do recebedor Pix <span class="hint">(opcional)</span></label>
+      <input id="recebedor" type="text" autocomplete="off" placeholder="Ex.: VDC Informatica">
 
       <p class="erro" id="erro" role="alert"></p>
 
@@ -220,14 +241,23 @@
   </section>
 
   <section class="card" id="mensagem-card" aria-label="Mensagem de cobrança" hidden>
-    <h2>Mensagem pronta para enviar</h2>
+    <h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a8 8 0 0 1-8 8H4l-1 1V12a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8z"/></svg>Mensagem pronta para enviar</h2>
     <p>Confira o texto, ajuste se quiser e copie ou abra direto no WhatsApp.</p>
     <label for="mensagem" class="hint">Texto da cobrança</label>
     <textarea id="mensagem"></textarea>
     <div class="acoes">
-      <button type="button" class="btn-copiar" id="copiar">Copiar mensagem</button>
-      <a class="btn btn-whats" id="whats" href="https://wa.me/?text=" target="_blank" rel="noopener">Abrir no WhatsApp</a>
+      <button type="button" class="btn-copiar" id="copiar"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar mensagem</button>
+      <a class="btn btn-whats" id="whats" href="https://wa.me/?text=" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg>Abrir no WhatsApp</a>
     </div>
+    <button type="button" class="btn-regenerar" id="regenerar" hidden>↻ Regerar mensagem automática</button>
+    <div class="pix-box" id="pix-box">
+      <h2><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3zM5 5v4h4V5zM13 3h8v8h-8zM15 5v4h4V5zM3 13h8v8H3zM5 15v4h4v-4zM13 13h3v3h-3zM18 13h3v3h-3zM13 18h3v3h-3zM18 18h3v3h-3z"/></svg>QR Code Pix</h2>
+      <p>Mostre ou envie para o cliente pagar o total atualizado.</p>
+      <canvas id="pix-canvas" width="480" height="480" aria-label="QR Code Pix"></canvas>
+      <p class="pix-copia" id="pix-copia"></p>
+      <button type="button" class="btn-copiar" id="copiar-pix"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar Pix copia e cola</button>
+    </div>
+    <p class="salvo">Seus dados e o texto editado ficam salvos neste aparelho.</p>
   </section>
 
   <section class="card" aria-label="Como funciona">
@@ -235,9 +265,9 @@
     <p>A calculadora conta os dias entre o vencimento e hoje, aplica a multa combinada sobre o valor original e calcula os juros de forma proporcional aos dias de atraso (juros do mês ÷ 30 × dias).</p>
     <p><strong>Importante:</strong> só cobre multa e juros se isso foi combinado com o cliente na hora da venda. Sem combinação, cobre o valor original e acerte as regras para as próximas vendas.</p>
     <div class="exemplo">
-      <p><strong>Exemplo:</strong> fiado de R$ 200,00 vencido há 30 dias, com multa de 2% e juros de 1% ao mês.</p>
+      <p><strong>Exemplo:</strong> valor de R$ 200,00 vencido há 30 dias, com multa de 2% e juros de 1% ao mês.</p>
       <p>Multa: R$ 4,00 · Juros: R$ 2,00 · <strong>Total atualizado: R$ 206,00</strong></p>
-      <div class="bubble">Olá, Maria! Tudo bem?<br><br>Passando para lembrar do fiado de R$ 200,00, que venceu há 30 dias. Com a multa e os juros combinados, o total atualizado ficou em <strong>R$ 206,00</strong>.<br><br>Consegue acertar hoje? Posso te passar a chave Pix para facilitar. Obrigado!<small>✓✓</small></div>
+      <div class="bubble">Olá, Maria! Tudo bem?<br><br>Passando para lembrar do valor de R$ 200,00, que venceu há 30 dias. Com a multa e os juros combinados, o total atualizado ficou em <strong>R$ 206,00</strong>.<br><br>Consegue acertar hoje? Posso te passar a chave Pix para facilitar. Obrigado!<small>✓✓</small></div>
     </div>
   </section>
 
@@ -245,7 +275,7 @@
     <h2>Perguntas frequentes</h2>
     <details>
       <summary>Como calcular o fiado atrasado com multa e juros?</summary>
-      <p>Some ao valor original a multa combinada e os juros proporcionais aos dias de atraso. Um fiado de R$ 200 vencido há 30 dias, com multa de 2% e juros de 1% ao mês, passa a R$ 206,00.</p>
+      <p>Some ao valor original a multa combinada e os juros proporcionais aos dias de atraso. Um valor de R$ 200 vencido há 30 dias, com multa de 2% e juros de 1% ao mês, passa a R$ 206,00.</p>
     </details>
     <details>
       <summary>Posso cobrar multa e juros no fiado?</summary>
@@ -279,78 +309,333 @@
 </main>
 
 <script>
+// QR Code encoder (byte mode, EC level M, mask 0) - implementação própria
+function qrMatrix(texto) {
+  var ECC_PER_BLOCK = [-1,10,16,26,18,24,16,18,22,22,26,30,22,22,24,24,28,28,26,26,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28];
+  var NUM_BLOCKS = [-1,1,1,1,2,2,4,4,4,5,5,5,8,9,9,10,10,11,13,14,16,17,17,18,20,21,23,25,26,28,29,31,33,35,38,40,43,45,47,49,51];
+  var bytes = [];
+  var utf8 = unescape(encodeURIComponent(texto));
+  for (var i = 0; i < utf8.length; i++) bytes.push(utf8.charCodeAt(i));
+
+  function rawModules(ver) {
+    var result = (16 * ver + 128) * ver + 64;
+    if (ver >= 2) {
+      var numAlign = Math.floor(ver / 7) + 2;
+      result -= (25 * numAlign - 10) * numAlign - 55;
+      if (ver >= 7) result -= 36;
+    }
+    return result;
+  }
+  function dataCapacity(ver) {
+    return Math.floor(rawModules(ver) / 8) - ECC_PER_BLOCK[ver] * NUM_BLOCKS[ver];
+  }
+  var version = -1;
+  for (var v = 1; v <= 20; v++) {
+    var lenBits = v <= 9 ? 8 : 16;
+    if (4 + lenBits + bytes.length * 8 <= dataCapacity(v) * 8) { version = v; break; }
+  }
+  if (version < 0) return null;
+
+  // Bitstream
+  var bits = [];
+  function pushBits(val, len) { for (var i = len - 1; i >= 0; i--) bits.push((val >>> i) & 1); }
+  pushBits(0x4, 4);
+  pushBits(bytes.length, version <= 9 ? 8 : 16);
+  bytes.forEach(function (b) { pushBits(b, 8); });
+  var capBits = dataCapacity(version) * 8;
+  pushBits(0, Math.min(4, capBits - bits.length));
+  pushBits(0, (8 - bits.length % 8) % 8);
+  for (var pad = 0xEC; bits.length < capBits; pad ^= 0xEC ^ 0x11) pushBits(pad, 8);
+  var data = [];
+  for (var i = 0; i < bits.length; i += 8) {
+    var byte = 0;
+    for (var j = 0; j < 8; j++) byte = (byte << 1) | bits[i + j];
+    data.push(byte);
+  }
+
+  // Reed-Solomon
+  var EXP = [], LOG = [];
+  for (var i = 0, x = 1; i < 255; i++) { EXP[i] = x; LOG[x] = i; x <<= 1; if (x & 0x100) x ^= 0x11D; }
+  function gfMul(a, b) { return (a && b) ? EXP[(LOG[a] + LOG[b]) % 255] : 0; }
+  function rsDivisor(deg) {
+    var result = [];
+    for (var i = 0; i < deg - 1; i++) result.push(0);
+    result.push(1);
+    var root = 1;
+    for (var i = 0; i < deg; i++) {
+      for (var j = 0; j < result.length; j++) {
+        result[j] = gfMul(result[j], root);
+        if (j + 1 < result.length) result[j] ^= result[j + 1];
+      }
+      root = gfMul(root, 0x02);
+    }
+    return result;
+  }
+  function rsRemainder(dat, div) {
+    var result = div.map(function () { return 0; });
+    dat.forEach(function (b) {
+      var factor = b ^ result.shift();
+      result.push(0);
+      div.forEach(function (coef, i) { result[i] ^= gfMul(coef, factor); });
+    });
+    return result;
+  }
+
+  // Blocos e intercalação
+  var numBlocks = NUM_BLOCKS[version], eccLen = ECC_PER_BLOCK[version];
+  var rawCodewords = Math.floor(rawModules(version) / 8);
+  var numShort = numBlocks - rawCodewords % numBlocks;
+  var shortLen = Math.floor(rawCodewords / numBlocks);
+  var divisor = rsDivisor(eccLen);
+  var blocks = [], k = 0;
+  for (var i = 0; i < numBlocks; i++) {
+    var datLen = shortLen - eccLen + (i >= numShort ? 1 : 0);
+    var block = data.slice(k, k + datLen); k += datLen;
+    var ecc = rsRemainder(block, divisor);
+    if (i < numShort) block.push(0);
+    blocks.push(block.concat(ecc));
+  }
+  var result = [];
+  for (var i = 0; i < blocks[0].length; i++) {
+    blocks.forEach(function (block, j) {
+      if (i !== shortLen - eccLen || j >= numShort) result.push(block[i]);
+    });
+  }
+
+  // Matriz
+  var size = version * 4 + 17;
+  var mod = [], func = [];
+  for (var y = 0; y < size; y++) { mod.push(new Array(size).fill(false)); func.push(new Array(size).fill(false)); }
+  function setFunc(x, y, dark) {
+    if (0 <= x && x < size && 0 <= y && y < size) { mod[y][x] = dark; func[y][x] = true; }
+  }
+  // Timing
+  for (var i = 0; i < size; i++) { setFunc(6, i, i % 2 === 0); setFunc(i, 6, i % 2 === 0); }
+  // Finders
+  function finder(cx, cy) {
+    for (var dy = -4; dy <= 4; dy++) for (var dx = -4; dx <= 4; dx++) {
+      var dist = Math.max(Math.abs(dx), Math.abs(dy));
+      setFunc(cx + dx, cy + dy, dist !== 2 && dist !== 4);
+    }
+  }
+  finder(3, 3); finder(size - 4, 3); finder(3, size - 4);
+  // Alignment
+  function alignPositions() {
+    if (version === 1) return [];
+    var num = Math.floor(version / 7) + 2;
+    var step = (version === 32) ? 26 :
+      Math.floor((version * 4 + num * 2 + 1) / (num * 2 - 2)) * 2;
+    var pos = [6], p = size - 7;
+    for (var i = 0; i < num - 1; i++, p -= step) pos.splice(1, 0, p);
+    return pos;
+  }
+  var align = alignPositions();
+  align.forEach(function (ay) {
+    align.forEach(function (ax) {
+      var corner = (ax === align[0] && ay === align[0]) ||
+        (ax === align[0] && ay === align[align.length - 1]) ||
+        (ax === align[align.length - 1] && ay === align[0]);
+      if (corner) return;
+      for (var dy = -2; dy <= 2; dy++) for (var dx = -2; dx <= 2; dx++)
+        setFunc(ax + dx, ay + dy, Math.max(Math.abs(dx), Math.abs(dy)) !== 1);
+    });
+  });
+  // Format bits (mask 0, EC M = 0)
+  function drawFormat(mask) {
+    var dataFmt = mask; // ecl M = 0
+    var rem = dataFmt;
+    for (var i = 0; i < 10; i++) rem = (rem << 1) ^ ((rem >>> 9) * 0x537);
+    var bitsFmt = ((dataFmt << 10) | rem) ^ 0x5412;
+    function bit(i) { return ((bitsFmt >>> i) & 1) !== 0; }
+    for (var i = 0; i <= 5; i++) setFunc(8, i, bit(i));
+    setFunc(8, 7, bit(6)); setFunc(8, 8, bit(7)); setFunc(7, 8, bit(8));
+    for (var i = 9; i < 15; i++) setFunc(14 - i, 8, bit(i));
+    for (var i = 0; i < 8; i++) setFunc(size - 1 - i, 8, bit(i));
+    for (var i = 8; i < 15; i++) setFunc(8, size - 15 + i, bit(i));
+    setFunc(8, size - 8, true);
+  }
+  drawFormat(0);
+  // Version info
+  if (version >= 7) {
+    var rem = version;
+    for (var i = 0; i < 12; i++) rem = (rem << 1) ^ ((rem >>> 11) * 0x1F25);
+    var bitsVer = (version << 12) | rem;
+    for (var i = 0; i < 18; i++) {
+      var dark = ((bitsVer >>> i) & 1) !== 0;
+      setFunc(size - 11 + i % 3, Math.floor(i / 3), dark);
+      setFunc(Math.floor(i / 3), size - 11 + i % 3, dark);
+    }
+  }
+  // Dados em zigzag com máscara 0
+  var dataBits = [];
+  result.forEach(function (b) { for (var i = 7; i >= 0; i--) dataBits.push((b >>> i) & 1); });
+  var idx = 0;
+  for (var right = size - 1; right >= 1; right -= 2) {
+    if (right === 6) right = 5;
+    for (var vert = 0; vert < size; vert++) {
+      for (var j = 0; j < 2; j++) {
+        var x = right - j;
+        var upward = ((right + 1) & 2) === 0;
+        var y = upward ? size - 1 - vert : vert;
+        if (!func[y][x]) {
+          var dark = idx < dataBits.length ? dataBits[idx] === 1 : false;
+          idx++;
+          if ((x + y) % 2 === 0) dark = !dark; // máscara 0
+          mod[y][x] = dark;
+        }
+      }
+    }
+  }
+  return mod;
+}
+
+
 (function () {
   "use strict";
 
   var nomeEl = document.getElementById("nome");
+  var telefoneEl = document.getElementById("telefone");
   var valorEl = document.getElementById("valor");
   var vencEl = document.getElementById("vencimento");
   var multaEl = document.getElementById("multa");
   var jurosEl = document.getElementById("juros");
+  var chavePixEl = document.getElementById("chavepix");
+  var recebedorEl = document.getElementById("recebedor");
   var erroEl = document.getElementById("erro");
   var resultadoEl = document.getElementById("resultado");
   var mensagemCard = document.getElementById("mensagem-card");
   var mensagemEl = document.getElementById("mensagem");
   var copiarBtn = document.getElementById("copiar");
   var whatsLink = document.getElementById("whats");
+  var regenerarBtn = document.getElementById("regenerar");
+  var pixBox = document.getElementById("pix-box");
+  var pixCanvas = document.getElementById("pix-canvas");
+  var pixCopia = document.getElementById("pix-copia");
+  var copiarPixBtn = document.getElementById("copiar-pix");
+  var campos = [nomeEl, telefoneEl, valorEl, vencEl, multaEl, jurosEl, chavePixEl, recebedorEl];
+  var mensagemManual = false;
+  var totalAtual = 0;
+  var payloadPix = "";
 
   var moeda = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
 
   function parseNumero(texto) {
     if (!texto) return NaN;
     var limpo = String(texto).trim().replace(/\s/g, "").replace(/^R\$/i, "");
-    if (limpo.indexOf(",") !== -1) {
-      limpo = limpo.replace(/\./g, "").replace(",", ".");
-    }
+    if (limpo.indexOf(",") !== -1) limpo = limpo.replace(/\./g, "").replace(",", ".");
     return parseFloat(limpo);
   }
-
-  function formatarData(iso) {
-    var p = iso.split("-");
-    return p[2] + "/" + p[1] + "/" + p[0];
+  function formatarData(iso) { var p = iso.split("-"); return p[2] + "/" + p[1] + "/" + p[0]; }
+  function mostrarErro(msg) {
+    erroEl.textContent = msg; erroEl.classList.add("visivel");
+    resultadoEl.classList.remove("visivel"); mensagemCard.hidden = true;
+  }
+  function ajustarTextarea() {
+    mensagemEl.style.height = "auto";
+    mensagemEl.style.height = (mensagemEl.scrollHeight + 4) + "px";
+  }
+  function telefoneWhats() {
+    var d = telefoneEl.value.replace(/\D/g, "");
+    if (!d) return "";
+    if (d.length >= 12 && d.indexOf("55") === 0) return d;
+    if (d.length === 10 || d.length === 11) return "55" + d;
+    return d;
+  }
+  function atualizarWhats() {
+    var tel = telefoneWhats();
+    whatsLink.href = "https://wa.me/" + tel + "?text=" + encodeURIComponent(mensagemEl.value);
   }
 
-  function mostrarErro(msg) {
-    erroEl.textContent = msg;
-    erroEl.classList.add("visivel");
-    resultadoEl.classList.remove("visivel");
-    mensagemCard.hidden = true;
+  // ---- Pix BR Code (EMV) ----
+  function campoEMV(id, valor) {
+    return id + String(valor.length).padStart(2, "0") + valor;
+  }
+  function crc16(texto) {
+    var crc = 0xFFFF;
+    for (var i = 0; i < texto.length; i++) {
+      crc ^= texto.charCodeAt(i) << 8;
+      for (var j = 0; j < 8; j++) crc = (crc & 0x8000) ? ((crc << 1) ^ 0x1021) : (crc << 1);
+      crc &= 0xFFFF;
+    }
+    return crc.toString(16).toUpperCase().padStart(4, "0");
+  }
+  function semAcento(t) {
+    return t.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^A-Za-z0-9 ]/g, "").trim().toUpperCase();
+  }
+  function gerarPayloadPix() {
+    var chave = chavePixEl.value.trim();
+    if (!chave || totalAtual <= 0) return "";
+    var nome = (semAcento(recebedorEl.value) || "RECEBEDOR").substring(0, 25);
+    var conta = campoEMV("00", "br.gov.bcb.pix") + campoEMV("01", chave);
+    var payload = campoEMV("00", "01") + campoEMV("26", conta) +
+      campoEMV("52", "0000") + campoEMV("53", "986") +
+      campoEMV("54", totalAtual.toFixed(2)) + campoEMV("58", "BR") +
+      campoEMV("59", nome) + campoEMV("60", "BRASIL") +
+      campoEMV("62", campoEMV("05", "***")) + "6304";
+    return payload + crc16(payload);
+  }
+  function desenharPix() {
+    payloadPix = gerarPayloadPix();
+    if (!payloadPix) { pixBox.classList.remove("visivel"); return; }
+    var matriz = qrMatrix(payloadPix);
+    if (!matriz) { pixBox.classList.remove("visivel"); return; }
+    var n = matriz.length, margem = 4, escala = Math.floor(480 / (n + margem * 2));
+    var tamanho = escala * (n + margem * 2);
+    pixCanvas.width = tamanho; pixCanvas.height = tamanho;
+    var ctx = pixCanvas.getContext("2d");
+    ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, tamanho, tamanho);
+    ctx.fillStyle = "#10222e";
+    for (var y = 0; y < n; y++) for (var x = 0; x < n; x++)
+      if (matriz[y][x]) ctx.fillRect((x + margem) * escala, (y + margem) * escala, escala, escala);
+    pixCopia.textContent = payloadPix;
+    pixBox.classList.add("visivel");
+  }
+
+  // ---- localStorage ----
+  var CHAVE_LS = "calculadora-fiado-vdc";
+  function salvar() {
+    try {
+      var dados = { mensagem: mensagemEl.value, mensagemManual: mensagemManual };
+      campos.forEach(function (el) { dados[el.id] = el.value; });
+      localStorage.setItem(CHAVE_LS, JSON.stringify(dados));
+    } catch (e) {}
+  }
+  function restaurar() {
+    try {
+      var dados = JSON.parse(localStorage.getItem(CHAVE_LS) || "null");
+      if (!dados) return;
+      campos.forEach(function (el) { if (dados[el.id]) el.value = dados[el.id]; });
+      if (dados.mensagemManual && dados.mensagem) {
+        mensagemManual = true;
+        mensagemEl.value = dados.mensagem;
+      }
+    } catch (e) {}
   }
 
   function calcular() {
     var valor = parseNumero(valorEl.value);
     var vencimento = vencEl.value;
-
     if (!valorEl.value.trim() && !vencimento) {
       erroEl.classList.remove("visivel");
       resultadoEl.classList.remove("visivel");
       mensagemCard.hidden = true;
+      salvar();
       return;
     }
-    if (isNaN(valor) || valor <= 0) {
-      mostrarErro("Informe o valor original do fiado, maior que zero. Ex.: 200,00");
-      return;
-    }
-    if (!vencimento) {
-      mostrarErro("Informe a data de vencimento do fiado.");
-      return;
-    }
-
+    if (isNaN(valor) || valor <= 0) { mostrarErro("Informe o valor original do débito, maior que zero. Ex.: 200,00"); salvar(); return; }
+    if (!vencimento) { mostrarErro("Informe a data de vencimento do débito."); salvar(); return; }
     var multaPct = multaEl.value.trim() ? parseNumero(multaEl.value) : 0;
     var jurosPct = jurosEl.value.trim() ? parseNumero(jurosEl.value) : 0;
     if (isNaN(multaPct) || multaPct < 0 || isNaN(jurosPct) || jurosPct < 0) {
-      mostrarErro("Multa e juros devem ser percentuais válidos. Ex.: multa 2, juros 1.");
-      return;
+      mostrarErro("Multa e juros devem ser percentuais válidos. Ex.: multa 2, juros 1."); salvar(); return;
     }
-
-    var hoje = new Date();
-    hoje.setHours(0, 0, 0, 0);
+    var hoje = new Date(); hoje.setHours(0, 0, 0, 0);
     var venc = new Date(vencimento + "T00:00:00");
     var dias = Math.max(0, Math.round((hoje - venc) / 86400000));
-
     var multa = dias > 0 ? valor * (multaPct / 100) : 0;
     var juros = dias > 0 ? valor * (jurosPct / 100) * (dias / 30) : 0;
     var total = valor + multa + juros;
+    totalAtual = total;
 
     erroEl.classList.remove("visivel");
     document.getElementById("r-dias").textContent =
@@ -363,61 +648,73 @@
     document.getElementById("r-total").textContent = moeda.format(total);
     resultadoEl.classList.add("visivel");
 
-    var nome = nomeEl.value.trim();
-    var saudacao = nome ? "Olá, " + nome + "! Tudo bem?" : "Olá! Tudo bem?";
-    var texto;
-    if (dias === 0) {
-      texto = saudacao + "\n\nPassando só para lembrar do fiado de " + moeda.format(valor) +
-        ", com vencimento em " + formatarData(vencimento) + "." +
-        "\n\nSe quiser, posso te passar a chave Pix para facilitar. Obrigado pela preferência!";
-    } else {
-      texto = saudacao + "\n\nPassando para lembrar do fiado de " + moeda.format(valor) +
-        ", que venceu em " + formatarData(vencimento) + " (" + dias + (dias === 1 ? " dia" : " dias") + " de atraso).";
-      if (multa > 0 || juros > 0) {
-        texto += "\n\nCom a multa e os juros combinados, o total atualizado ficou em " + moeda.format(total) + ".";
+    if (!mensagemManual) {
+      var nome = nomeEl.value.trim();
+      var saudacao = nome ? "Olá, " + nome + "! Tudo bem?" : "Olá! Tudo bem?";
+      var texto;
+      if (dias === 0) {
+        texto = saudacao + "\n\nPassando só para lembrar do valor de " + moeda.format(valor) +
+          ", com vencimento em " + formatarData(vencimento) + "." +
+          "\n\nSe quiser, posso te passar a chave Pix para facilitar. Obrigado pela preferência!";
       } else {
-        texto += "\n\nO total continua sendo " + moeda.format(total) + ".";
+        texto = saudacao + "\n\nPassando para lembrar do valor de " + moeda.format(valor) +
+          ", que venceu em " + formatarData(vencimento) + " (" + dias + (dias === 1 ? " dia" : " dias") + " de atraso).";
+        if (multa > 0 || juros > 0) {
+          texto += "\n\nCom a multa e os juros combinados, o total atualizado ficou em " + moeda.format(total) + ".";
+        } else {
+          texto += "\n\nO total continua sendo " + moeda.format(total) + ".";
+        }
+        texto += "\n\nConsegue acertar hoje? Posso te passar a chave Pix para facilitar. Se estiver apertado, me chama que a gente combina. Obrigado!";
       }
-      texto += "\n\nConsegue acertar hoje? Posso te passar a chave Pix para facilitar. Se estiver apertado, me chama que a gente combina. Obrigado!";
+      if (chavePixEl.value.trim()) texto += "\n\nChave Pix: " + chavePixEl.value.trim();
+      mensagemEl.value = texto;
     }
-
-    mensagemEl.value = texto;
-    whatsLink.href = "https://wa.me/?text=" + encodeURIComponent(texto);
+    regenerarBtn.hidden = !mensagemManual;
     mensagemCard.hidden = false;
+    ajustarTextarea();
+    atualizarWhats();
+    desenharPix();
+    salvar();
   }
 
   ["input", "change"].forEach(function (evento) {
-    [nomeEl, valorEl, vencEl, multaEl, jurosEl].forEach(function (el) {
-      el.addEventListener(evento, calcular);
-    });
+    campos.forEach(function (el) { el.addEventListener(evento, calcular); });
   });
-
   mensagemEl.addEventListener("input", function () {
-    whatsLink.href = "https://wa.me/?text=" + encodeURIComponent(mensagemEl.value);
+    mensagemManual = true;
+    regenerarBtn.hidden = false;
+    ajustarTextarea();
+    atualizarWhats();
+    salvar();
   });
-
-  copiarBtn.addEventListener("click", function () {
-    function sucesso() {
-      copiarBtn.textContent = "Mensagem copiada ✓";
-      setTimeout(function () { copiarBtn.textContent = "Copiar mensagem"; }, 2500);
-    }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(mensagemEl.value).then(sucesso, function () {
-        mensagemEl.select();
-        document.execCommand("copy");
-        sucesso();
-      });
-    } else {
-      mensagemEl.select();
-      document.execCommand("copy");
-      sucesso();
-    }
-  });
-
-  document.getElementById("form").addEventListener("submit", function (e) {
-    e.preventDefault();
+  regenerarBtn.addEventListener("click", function () {
+    mensagemManual = false;
     calcular();
   });
+
+  function copiarTexto(texto, btn, rotulo) {
+    function sucesso() {
+      var antes = btn.innerHTML;
+      btn.textContent = "Copiado ✓";
+      setTimeout(function () { btn.innerHTML = antes; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(texto).then(sucesso, function () {
+        mensagemEl.select(); document.execCommand("copy"); sucesso();
+      });
+    } else {
+      mensagemEl.select(); document.execCommand("copy"); sucesso();
+    }
+  }
+  copiarBtn.addEventListener("click", function () { copiarTexto(mensagemEl.value, copiarBtn); });
+  copiarPixBtn.addEventListener("click", function () { if (payloadPix) copiarTexto(payloadPix, copiarPixBtn); });
+
+  document.getElementById("form").addEventListener("submit", function (e) {
+    e.preventDefault(); calcular();
+  });
+
+  restaurar();
+  calcular();
 })();
 </script>
 </body>
