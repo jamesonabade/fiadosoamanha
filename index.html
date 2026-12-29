@@ -9,6 +9,14 @@
 <meta name="keywords" content="fiado sob controle, calculadora fiado atrasado, cobrança WhatsApp, QR Pix, controle de fiado, mensagem de cobrança">
 <link rel="canonical" href="https://fiadosobcontrole.jameson.tec.br/">
 <meta name="google-site-verification" content="5uk9IT4t0QVmsXDDpdWDHl495wMgGFITZZM2IejI6OA">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4ZG27JTEGC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4ZG27JTEGC');
+</script>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Fiado sob Controle — Calculadora de Fiado Atrasado">
@@ -724,6 +732,45 @@ function qrMatrix(texto) {
 
   restaurar();
   calcular();
+})();
+</script>
+<script>
+// Eventos de clique (Google Analytics)
+(function () {
+  function evento(nome, params) {
+    if (typeof gtag === "function") gtag("event", nome, params || {});
+  }
+  var whats = document.getElementById("whats");
+  if (whats) whats.addEventListener("click", function () {
+    evento("click_whatsapp", { event_category: "calculadora", event_label: "Abrir no WhatsApp" });
+  });
+  var copiar = document.getElementById("copiar");
+  if (copiar) copiar.addEventListener("click", function () {
+    evento("click_copiar_mensagem", { event_category: "calculadora", event_label: "Copiar mensagem" });
+  });
+  var copiarPix = document.getElementById("copiar-pix");
+  if (copiarPix) copiarPix.addEventListener("click", function () {
+    evento("click_copiar_pix", { event_category: "calculadora", event_label: "Copiar Pix copia e cola" });
+  });
+  var ofertas = {
+    "https://pay.kiwify.com.br/gchq0Ep": { oferta: "Essencial", valor: 9.90 },
+    "https://pay.kiwify.com.br/RryAnBT": { oferta: "Completo", valor: 14.90 },
+    "https://pay.kiwify.com.br/vbPoLLP": { oferta: "Premium", valor: 29.90 }
+  };
+  document.querySelectorAll('a[href^="https://pay.kiwify.com.br/"]').forEach(function (link) {
+    var info = ofertas[link.href];
+    if (!info) return;
+    link.addEventListener("click", function () {
+      evento("click_oferta_kiwify", {
+        event_category: "ofertas",
+        event_label: info.oferta,
+        oferta: info.oferta,
+        valor: info.valor,
+        value: info.valor,
+        currency: "BRL"
+      });
+    });
+  });
 })();
 </script>
 </body>
