@@ -1352,8 +1352,64 @@
       body.page-planilha .offers-section { display: grid; grid-template-columns: repeat(3, 1fr); align-items: stretch; }
       body.page-planilha .offers-section > .stack-8 { grid-column: 1 / -1; }
     }
+
+    /* ============================================================
+       MELHORIAS 31/12 — links do design system, textos e desktop
+    ============================================================ */
+    a { color: var(--green); text-underline-offset: 3px; }
+    a:visited { color: var(--green-dark); }
+    .card a:not(.btn), .info-section a, .hook-card a:not(.btn) { color: var(--green); font-weight: 600; }
+    .card a:not(.btn):visited, .info-section a:visited { color: var(--green-dark); }
+    .site-logo, .nav-link, .site-footer-mail, .carousel-slide { text-decoration: none; }
+    .seo-section .t-body { max-width: 68ch; }
+    .seo-section ol, .seo-section ul { padding-left: 22px; display: flex; flex-direction: column; gap: 8px; }
+    .seo-section li { line-height: 1.55; }
+    .formula-box { background: var(--bg); border: 1px solid var(--border); border-radius: 16px; padding: 16px; }
+    .formula-box p { margin: 0; }
+    .formula-box .formula-line { font-weight: 700; color: var(--green-dark); font-size: 17px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+    .footer-links a { color: var(--green); font-weight: 600; font-size: 14px; }
+    .field-row-2 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (max-width: 767px) {
+      .carousel { height: 252px; }
+      .carousel-title { font-size: 23px; }
+      .page-body { padding-top: 16px; }
+      .page-dynamic-header { padding: 12px 20px 14px; }
+    }
+    @media (min-width: 640px) {
+      .field-row-2 { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 1024px) {
+      .page-shell, .site-footer-inner { max-width: 1120px; }
+      body.page-planilha .page-shell, body.page-planilha .site-footer-inner { max-width: 1120px; }
+      body.page-planilha .site-header, body.page-planilha .page-dynamic-header,
+      body.page-planilha .page-body > *:not(.offers-section) { max-width: none; }
+      .carousel { height: 330px; margin: 24px 24px 0; }
+      .page-dynamic-header { padding: 28px 24px 8px; }
+      .page-body {
+        display: grid; grid-template-columns: 1.35fr 1fr;
+        gap: 28px; padding: 28px 24px 48px; align-items: start;
+      }
+      .page-body > * { grid-column: 1 / -1; min-width: 0; }
+      .page-body > #calculadora { grid-column: 1; }
+      .page-body > #resultado { grid-column: 2; }
+      .page-body > .hook-card--main { grid-column: 1; }
+      .page-body > .hook-card--minor { grid-column: 2; }
+      .page-body > .info-section { grid-column: auto; }
+      .card { padding: 28px; }
+      .seo-section .stack-16 {
+        display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 20px 36px; align-items: start;
+      }
+      .seo-section .stack-16 > * { grid-column: 1; }
+      .seo-section .formula-box { grid-column: 2; grid-row: 2 / span 3; position: sticky; top: 24px; }
+      .seo-section .stack-16 > h2, .seo-section .stack-16 > h3, .seo-section .stack-16 > .faq-list { grid-column: 1 / -1; }
+      .seo-section h2, .seo-section h3, .seo-section .faq-list { grid-column: 1 / -1; }
+      .seo-section .faq-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: start; }
+      .site-footer-inner { flex-direction: row; align-items: center; justify-content: space-between; gap: 16px; }
+      .offers-section { grid-template-columns: repeat(3, 1fr); }
+    }
   </style>
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de fiado", "url": "https://fiadosobcontrole.jameson.tec.br/", "description": "Calculadora gratuita de fiado atrasado com multa, juros e mensagem pronta de cobrança.", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "pt-BR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Como cobrar fiado atrasado sem constranger o cliente?", "acceptedAnswer": {"@type": "Answer", "text": "Calcule o valor com multa e juros, envie uma mensagem curta e educada lembrando o vencimento e ofereça a chave Pix. A calculadora acima já gera essa mensagem pronta para o WhatsApp."}}, {"@type": "Question", "name": "Quanto cobrar de juros no fiado?", "acceptedAnswer": {"@type": "Answer", "text": "O combinado com o cliente é o que vale. Um padrão comum no comércio é multa de 2% uma única vez e juros de 1% ao mês sobre o valor da compra, proporcional aos dias de atraso."}}, {"@type": "Question", "name": "Existe mensagem pronta para cobrar fiado no WhatsApp?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Depois de calcular, a página gera um texto educado com nome do cliente, valor, data de vencimento e dias de atraso, pronto para copiar ou enviar no WhatsApp, com a chave Pix se você preencher."}}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de fiado", "url": "https://fiadosobcontrole.jameson.tec.br/", "description": "Calculadora gratuita de fiado atrasado com multa, juros e mensagem pronta de cobrança.", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "pt-BR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Como cobrar fiado atrasado sem constranger o cliente?", "acceptedAnswer": {"@type": "Answer", "text": "Calcule o valor com multa e juros, envie uma mensagem curta e educada lembrando o vencimento e ofereça a chave Pix. A calculadora acima já gera essa mensagem pronta para o WhatsApp."}}, {"@type": "Question", "name": "Quanto cobrar de juros no fiado?", "acceptedAnswer": {"@type": "Answer", "text": "O combinado com o cliente é o que vale. Um padrão comum no comércio é multa de 2% uma única vez e juros de 1% ao mês sobre o valor da compra, proporcional aos dias de atraso."}}, {"@type": "Question", "name": "Existe mensagem pronta para cobrar fiado no WhatsApp?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Depois de calcular, a página gera um texto educado com nome do cliente, valor, data de vencimento e dias de atraso, pronto para copiar ou enviar no WhatsApp, com a chave Pix se você preencher."}}, {"@type": "Question", "name": "Posso cobrar multa e juros no fiado?", "acceptedAnswer": {"@type": "Answer", "text": "Pode, desde que tenha sido combinado com o cliente na hora da venda. Para venda ao consumidor, a multa por atraso é limitada a 2% do valor. Os juros mais comuns no comércio são de 1% ao mês, proporcionais aos dias de atraso."}}, {"@type": "Question", "name": "E se o cliente não pagar o fiado?", "acceptedAnswer": {"@type": "Answer", "text": "Comece com a cobrança educada e ofereça dividir o valor em partes — quem está apertado costuma aceitar um combinado. Guarde o registro da compra (data, item e valor) e evite vender fiado de novo para quem está em atraso."}}, {"@type": "Question", "name": "A calculadora guarda os dados que eu digito?", "acceptedAnswer": {"@type": "Answer", "text": "Não. A conta é feita no seu próprio celular ou computador. Nome, valor e chave Pix não são enviados para nenhum servidor."}}]}]</script>
 </head>
 <body>
   <div class="page-shell">
@@ -1576,6 +1632,18 @@
                   <input class="field-input" id="f-nome" type="text" value="" placeholder="Ex.: Dona Maria" autocomplete="off" />
                 </div>
 
+                <div class="field-row-2">
+                  <div class="field-group">
+                    <label class="field-label" for="f-item">O que foi comprado (opcional)</label>
+                    <input class="field-input" id="f-item" type="text" value="" placeholder="Ex.: gás de cozinha" autocomplete="off" />
+                  </div>
+                  <div class="field-group">
+                    <label class="field-label" for="f-assinatura">Seu negócio (opcional)</label>
+                    <input class="field-input" id="f-assinatura" type="text" value="" placeholder="Ex.: Mercadinho do Zé" autocomplete="off" />
+                    <span class="field-hint">Entra como assinatura no fim da mensagem.</span>
+                  </div>
+                </div>
+
                 <div class="field-group">
                   <label class="field-label" for="f-valor">Valor da compra (R$)</label>
                   <input class="field-input" id="f-valor" type="text" inputmode="decimal" value="150,00" autocomplete="off" />
@@ -1600,6 +1668,18 @@
                 <div class="field-group">
                   <label class="field-label" for="f-pix">Sua chave Pix (opcional)</label>
                   <input class="field-input" id="f-pix" type="text" value="" placeholder="CPF, telefone ou e-mail" autocomplete="off" />
+                </div>
+
+                <div class="field-row-2">
+                  <div class="field-group">
+                    <label class="field-label" for="f-pix-nome">Nome de quem recebe o Pix (opcional)</label>
+                    <input class="field-input" id="f-pix-nome" type="text" value="" placeholder="Ex.: Mercadinho do Zé" autocomplete="off" maxlength="40" />
+                    <span class="field-hint">Aparece para o cliente na hora de pagar o copia e cola.</span>
+                  </div>
+                  <div class="field-group">
+                    <label class="field-label" for="f-pix-cidade">Cidade de quem recebe (opcional)</label>
+                    <input class="field-input" id="f-pix-cidade" type="text" value="" placeholder="Ex.: Vitória da Conquista" autocomplete="off" maxlength="30" />
+                  </div>
                 </div>
 
                 <p class="form-notice" id="fiado-error" hidden role="alert"></p>
@@ -1680,7 +1760,7 @@
             </section>
 
             
-            <section class="card" aria-labelledby="titulo-como-calcular-fiado" data-reveal>
+            <section class="card seo-section" aria-labelledby="titulo-como-calcular-fiado" data-reveal>
               <div class="stack-16">
                 <h2 id="titulo-como-calcular-fiado">Como calcular o fiado atrasado</h2>
                 <p class="t-body">Para saber quanto cobrar de um fiado atrasado, some ao valor da compra a multa combinada e os juros proporcionais aos dias de atraso. A calculadora de fiado acima faz essa conta automaticamente.</p>
@@ -1690,10 +1770,18 @@
                   <li>Confira os juros ao mês (o padrão comum é 1% ao mês, proporcional aos dias).</li>
                   <li>Toque em Calcular e envie a mensagem pronta de cobrança.</li>
                 </ol>
-                <p class="t-body"><strong>Exemplo:</strong> uma compra de R$ 150,00 vencida há 45 dias, com multa de 2% (R$ 3,00) e juros de 1% ao mês (R$ 2,25 no período), totaliza <strong>R$ 155,25</strong> para cobrar hoje.</p>
+                <div class="formula-box">
+                  <p class="t-body"><strong>Como a conta é feita</strong></p>
+                  <p class="t-body formula-line">Total = valor da compra + multa + juros dos dias de atraso</p>
+                  <ul class="t-body">
+                    <li><strong>Multa:</strong> percentual único sobre a compra (padrão 2%).</li>
+                    <li><strong>Juros:</strong> percentual ao mês, proporcional aos dias (padrão 1% ao mês).</li>
+                    <li><strong>Exemplo:</strong> R$ 150,00 + R$ 3,00 de multa + R$ 2,25 de juros em 45 dias = <strong>R$ 155,25</strong>.</li>
+                  </ul>
+                </div>
                 <p class="t-body">Depois de cobrar certo o atraso, vale conferir se o preço da venda estava certo na <a href="/preco-justo/">calculadora de preço justo e margem de lucro</a>. E para não perder nenhum cliente que deve, conheça a <a href="/fiado-sob-controle/">planilha Fiado sob controle para organizar todos os fiados</a>.</p>
                 <h3>Perguntas frequentes sobre fiado atrasado</h3>
-                <div class="faq-list"><details class="faq-item"><summary>Como cobrar fiado atrasado sem constranger o cliente?</summary><p class="faq-answer">Calcule o valor com multa e juros, envie uma mensagem curta e educada lembrando o vencimento e ofereça a chave Pix. A calculadora acima já gera essa mensagem pronta para o WhatsApp.</p></details><details class="faq-item"><summary>Quanto cobrar de juros no fiado?</summary><p class="faq-answer">O combinado com o cliente é o que vale. Um padrão comum no comércio é multa de 2% uma única vez e juros de 1% ao mês sobre o valor da compra, proporcional aos dias de atraso.</p></details><details class="faq-item"><summary>Existe mensagem pronta para cobrar fiado no WhatsApp?</summary><p class="faq-answer">Sim. Depois de calcular, a página gera um texto educado com nome do cliente, valor, data de vencimento e dias de atraso, pronto para copiar ou enviar no WhatsApp, com a chave Pix se você preencher.</p></details></div>
+                <div class="faq-list"><details class="faq-item"><summary>Como cobrar fiado atrasado sem constranger o cliente?</summary><p class="faq-answer">Calcule o valor com multa e juros, envie uma mensagem curta e educada lembrando o vencimento e ofereça a chave Pix. A calculadora acima já gera essa mensagem pronta para o WhatsApp.</p></details><details class="faq-item"><summary>Quanto cobrar de juros no fiado?</summary><p class="faq-answer">O combinado com o cliente é o que vale. Um padrão comum no comércio é multa de 2% uma única vez e juros de 1% ao mês sobre o valor da compra, proporcional aos dias de atraso.</p></details><details class="faq-item"><summary>Existe mensagem pronta para cobrar fiado no WhatsApp?</summary><p class="faq-answer">Sim. Depois de calcular, a página gera um texto educado com nome do cliente, valor, data de vencimento e dias de atraso, pronto para copiar ou enviar no WhatsApp, com a chave Pix se você preencher.</p></details><details class="faq-item"><summary>Posso cobrar multa e juros no fiado?</summary><p class="faq-answer">Pode, desde que tenha sido combinado com o cliente na hora da venda. Para venda ao consumidor, a multa por atraso é limitada a 2% do valor. Os juros mais comuns no comércio são de 1% ao mês, proporcionais aos dias de atraso.</p></details><details class="faq-item"><summary>E se o cliente não pagar o fiado?</summary><p class="faq-answer">Comece com a cobrança educada e ofereça dividir o valor em partes — quem está apertado costuma aceitar um combinado. Guarde o registro da compra (data, item e valor) e evite vender fiado de novo para quem está em atraso.</p></details><details class="faq-item"><summary>A calculadora guarda os dados que eu digito?</summary><p class="faq-answer">Não. A conta é feita no seu próprio celular ou computador. Nome, valor e chave Pix não são enviados para nenhum servidor.</p></details></div>
               </div>
             </section>
 
@@ -1719,6 +1807,12 @@
     <div class="site-footer-inner">
             <p class="site-footer-brand">Fiado sob controle</p>
             <p class="site-footer-text">Fiado sob controle — feito para pequeno comerciante.</p>
+            <nav class="footer-links" aria-label="Páginas do site">
+              <a href="/privacidade/">Privacidade</a>
+              <a href="/termos/">Termos de uso</a>
+              <a href="/ajuda/">Ajuda</a>
+              <a href="/sobre/">Sobre</a>
+            </nav>
             <a class="site-footer-mail" href="mailto:fiadosobcontrole@gmail.com">fiadosobcontrole@gmail.com</a>
               </div>
   </footer>
@@ -2251,7 +2345,14 @@
         return crc.toString(16).toUpperCase().padStart(4, "0");
       }
 
-      function buildPixPayload(chave, valor) {
+      function normalizePixText(text, maxLen, fallback) {
+        const clean = String(text || "")
+          .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+          .replace(/[^A-Za-z0-9 ]/g, " ").replace(/\s+/g, " ").trim().toUpperCase();
+        return (clean || fallback).slice(0, maxLen);
+      }
+
+      function buildPixPayload(chave, valor, nomeRecebedor, cidadeRecebedor) {
         const cleanKey = chave.trim();
         const gui = emvField("00", "br.gov.bcb.pix");
         const keyField = emvField("01", cleanKey);
@@ -2265,8 +2366,8 @@
           emvField("53", "986") +
           emvField("54", amountStr) +
           emvField("58", "BR") +
-          emvField("59", "FIADO SOB CONTROLE") +
-          emvField("60", "SAO PAULO") +
+          emvField("59", normalizePixText(nomeRecebedor, 25, "FIADO SOB CONTROLE")) +
+          emvField("60", normalizePixText(cidadeRecebedor, 15, "BRASIL")) +
           emvField("62", emvField("05", "FIADO")) +
           "6304";
 
@@ -2287,6 +2388,10 @@
         const inputMulta = document.getElementById("f-multa");
         const inputJuros = document.getElementById("f-juros");
         const inputPix = document.getElementById("f-pix");
+        const inputItem = document.getElementById("f-item");
+        const inputAssinatura = document.getElementById("f-assinatura");
+        const inputPixNome = document.getElementById("f-pix-nome");
+        const inputPixCidade = document.getElementById("f-pix-cidade");
         const dataHint = document.getElementById("f-data-hint");
         const errorBox = document.getElementById("fiado-error");
 
@@ -2316,6 +2421,7 @@
         let ultimaDataCompra = dataPadrao;
         let ultimosDiasAtraso = 45;
         let totalAlreadyAnimated = false;
+        let pixCopiaGerado = false;
 
         function buildMessage(nomeCliente, total, dataCompra, diffDays, chavePix) {
           const saudacao = nomeCliente
@@ -2325,19 +2431,29 @@
           const valorFmt = formatDecimalBR(total);
           const dataBR = formatDateBR(dataCompra);
           const diasParte = diffDays === 1 ? "1 dia de atraso" : diffDays + " dias de atraso";
+          const item = inputItem ? inputItem.value.trim() : "";
+          const itemParte = item ? ", referente a " + item : "";
 
           let msg =
             saudacao +
-            "\n\nPassando para lembrar do valor de R$ " +
+            "\n\nPassando para lembrar do valor de *R$ " +
             valorFmt +
+            "*" + itemParte +
             ", que venceu em " +
             dataBR +
             " (" +
             diasParte +
-            ").\n\nConsegue acertar hoje? Posso te passar a chave Pix para facilitar. Se estiver apertado, me chama que a gente combina. Obrigado!";
+            ").\n\nConsegue acertar hoje? Posso te passar a chave Pix para facilitar. Se estiver apertado, me chama que a gente combina — dá para dividir em partes. Obrigado!";
 
-          if (chavePix) {
+          if (chavePix && pixCopiaGerado) {
+            msg += "\n\nTe mando o Pix copia e cola aqui embaixo, já com o valor certinho.";
+          } else if (chavePix) {
             msg += "\n\nChave Pix: " + chavePix;
+          }
+
+          const assinatura = inputAssinatura ? inputAssinatura.value.trim() : "";
+          if (assinatura) {
+            msg += "\n\n" + assinatura;
           }
 
           return msg;
@@ -2360,12 +2476,13 @@
           if (chavePix) {
             btnGerarPix.hidden = false;
             if (!pixOutput.hidden) {
-              pixCodeText.textContent = buildPixPayload(chavePix, ultimoTotalFiado);
+              pixCodeText.textContent = buildPixPayload(chavePix, ultimoTotalFiado, inputPixNome.value, inputPixCidade.value);
             }
           } else {
             btnGerarPix.hidden = true;
             pixOutput.hidden = true;
             pixCodeText.textContent = "";
+            pixCopiaGerado = false;
           }
         }
 
@@ -2443,6 +2560,9 @@
 
         inputNome.addEventListener("input", syncPixVisibilityAndMessage);
         inputPix.addEventListener("input", syncPixVisibilityAndMessage);
+        [inputItem, inputAssinatura, inputPixNome, inputPixCidade].forEach(function (el) {
+          if (el) el.addEventListener("input", syncPixVisibilityAndMessage);
+        });
 
         btnCopiarMsg.addEventListener("click", function () {
           copyToClipboard(resMensagem.textContent || "", btnCopiarMsg, "Copiar mensagem", "Mensagem copiada");
@@ -2456,8 +2576,10 @@
             pixCodeText.textContent = "";
             return;
           }
-          pixCodeText.textContent = buildPixPayload(chave, ultimoTotalFiado);
+          pixCopiaGerado = true;
+          pixCodeText.textContent = buildPixPayload(chave, ultimoTotalFiado, inputPixNome.value, inputPixCidade.value);
           pixOutput.hidden = false;
+          syncPixVisibilityAndMessage();
         });
 
         btnCopiarPix.addEventListener("click", function () {
