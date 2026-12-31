@@ -1414,6 +1414,21 @@
       .page-body > [aria-labelledby="titulo-passos-b"],
       .page-body > [aria-labelledby="titulo-exemplo-b"] { grid-column: 2; }
     }
+
+    /* CORREÇÕES URGENTES 31/12 — contraste, sobreposição e rodapé */
+    a.btn-primary, a.btn-primary:visited { color: #FFFFFF; }
+    a.btn-outline, a.btn-outline:visited { color: var(--green-dark); }
+    [data-reveal], [data-reveal].reveal-animate { opacity: 1 !important; transform: none !important; animation: none !important; }
+    .seo-section .formula-box { position: static !important; }
+    .carousel-img { object-position: center 28%; }
+    .carousel-caption { bottom: 0; padding: 44px 24px 40px; background: linear-gradient(to top, rgba(16,30,20,0.94) 0%, rgba(16,30,20,0.78) 55%, rgba(16,30,20,0) 100%); }
+    .carousel-title, .carousel-desc { text-shadow: 0 1px 10px rgba(16,30,20,0.9); }
+    .carousel-hint { background: rgba(16,30,20,0.75); color: #FFFFFF; }
+    .site-footer { overflow: hidden; }
+    .site-footer a, .site-footer a:visited { color: #BFE3CC; }
+    .site-footer-inner { box-sizing: border-box; padding: 0 4px; flex-wrap: wrap; }
+    .site-footer-inner > * { min-width: 0; }
+    body { overflow-x: hidden; }
   </style>
 </head>
 <body class="page-planilha">

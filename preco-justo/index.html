@@ -1414,6 +1414,21 @@
       .page-body > [aria-labelledby="titulo-passos-b"],
       .page-body > [aria-labelledby="titulo-exemplo-b"] { grid-column: 2; }
     }
+
+    /* CORREÇÕES URGENTES 31/12 — contraste, sobreposição e rodapé */
+    a.btn-primary, a.btn-primary:visited { color: #FFFFFF; }
+    a.btn-outline, a.btn-outline:visited { color: var(--green-dark); }
+    [data-reveal], [data-reveal].reveal-animate { opacity: 1 !important; transform: none !important; animation: none !important; }
+    .seo-section .formula-box { position: static !important; }
+    .carousel-img { object-position: center 28%; }
+    .carousel-caption { bottom: 0; padding: 44px 24px 40px; background: linear-gradient(to top, rgba(16,30,20,0.94) 0%, rgba(16,30,20,0.78) 55%, rgba(16,30,20,0) 100%); }
+    .carousel-title, .carousel-desc { text-shadow: 0 1px 10px rgba(16,30,20,0.9); }
+    .carousel-hint { background: rgba(16,30,20,0.75); color: #FFFFFF; }
+    .site-footer { overflow: hidden; }
+    .site-footer a, .site-footer a:visited { color: #BFE3CC; }
+    .site-footer-inner { box-sizing: border-box; padding: 0 4px; flex-wrap: wrap; }
+    .site-footer-inner > * { min-width: 0; }
+    body { overflow-x: hidden; }
   </style>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Preço justo", "url": "https://fiadosobcontrole.jameson.tec.br/preco-justo/", "description": "Calculadora gratuita de preço de venda e margem de lucro.", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "pt-BR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Como calcular a margem de lucro de um produto?", "acceptedAnswer": {"@type": "Answer", "text": "Divida o custo por (1 − margem desejada − taxas). Por exemplo, custo de R$ 35,00, margem de 25% e taxas de 5% resultam em preço de venda de R$ 50,00 e lucro de R$ 12,50 por venda."}}, {"@type": "Question", "name": "Qual é o preço justo para vender sem prejuízo?", "acceptedAnswer": {"@type": "Answer", "text": "É o preço que cobre o custo do produto, as taxas de cartão ou marketplace e ainda deixa a margem que você quer ganhar. A calculadora acima mostra esse valor a partir dos seus números."}}, {"@type": "Question", "name": "Margem de lucro é o mesmo que markup?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Markup é quanto você acrescenta sobre o custo; margem é quanto do preço final fica com você. Confundir os dois é um erro comum que faz vender mais barato do que o planejado."}}, {"@type": "Question", "name": "Qual margem de lucro devo colocar no preço?", "acceptedAnswer": {"@type": "Answer", "text": "Depende do produto e dos seus custos fixos (aluguel, energia, seu tempo). Como ponto de partida, muita gente trabalha entre 20% e 40% sobre o preço final. Se a margem não cobre os custos do mês, o preço está baixo mesmo vendendo bem."}}, {"@type": "Question", "name": "Preciso incluir a taxa do cartão no preço?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, se você aceita cartão ou vende em marketplace. A taxa sai do preço final: numa venda de R$ 50,00 com taxa de 5%, são R$ 2,50 a menos. A calculadora já desconta isso para a margem não encolher."}}, {"@type": "Question", "name": "Por que somar 30% ao custo não dá 30% de margem?", "acceptedAnswer": {"@type": "Answer", "text": "Porque margem é sobre o preço final, não sobre o custo. Um produto de R$ 35,00 vendido a R$ 45,50 (custo + 30%) deixa R$ 10,50, que é cerca de 23% do preço — menos do que os 30% que você queria."}}]}]</script>
 </head>

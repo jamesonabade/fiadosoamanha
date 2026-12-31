@@ -1414,6 +1414,21 @@
       .page-body > [aria-labelledby="titulo-passos-b"],
       .page-body > [aria-labelledby="titulo-exemplo-b"] { grid-column: 2; }
     }
+
+    /* CORREÇÕES URGENTES 31/12 — contraste, sobreposição e rodapé */
+    a.btn-primary, a.btn-primary:visited { color: #FFFFFF; }
+    a.btn-outline, a.btn-outline:visited { color: var(--green-dark); }
+    [data-reveal], [data-reveal].reveal-animate { opacity: 1 !important; transform: none !important; animation: none !important; }
+    .seo-section .formula-box { position: static !important; }
+    .carousel-img { object-position: center 28%; }
+    .carousel-caption { bottom: 0; padding: 44px 24px 40px; background: linear-gradient(to top, rgba(16,30,20,0.94) 0%, rgba(16,30,20,0.78) 55%, rgba(16,30,20,0) 100%); }
+    .carousel-title, .carousel-desc { text-shadow: 0 1px 10px rgba(16,30,20,0.9); }
+    .carousel-hint { background: rgba(16,30,20,0.75); color: #FFFFFF; }
+    .site-footer { overflow: hidden; }
+    .site-footer a, .site-footer a:visited { color: #BFE3CC; }
+    .site-footer-inner { box-sizing: border-box; padding: 0 4px; flex-wrap: wrap; }
+    .site-footer-inner > * { min-width: 0; }
+    body { overflow-x: hidden; }
   </style>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de fiado", "url": "https://fiadosobcontrole.jameson.tec.br/", "description": "Calculadora gratuita de fiado atrasado com multa, juros e mensagem pronta de cobrança.", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "pt-BR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Como cobrar fiado atrasado sem constranger o cliente?", "acceptedAnswer": {"@type": "Answer", "text": "Calcule o valor com multa e juros, envie uma mensagem curta e educada lembrando o vencimento e ofereça a chave Pix. A calculadora acima já gera essa mensagem pronta para o WhatsApp."}}, {"@type": "Question", "name": "Quanto cobrar de juros no fiado?", "acceptedAnswer": {"@type": "Answer", "text": "O combinado com o cliente é o que vale. Um padrão comum no comércio é multa de 2% uma única vez e juros de 1% ao mês sobre o valor da compra, proporcional aos dias de atraso."}}, {"@type": "Question", "name": "Existe mensagem pronta para cobrar fiado no WhatsApp?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Depois de calcular, a página gera um texto educado com nome do cliente, valor, data de vencimento e dias de atraso, pronto para copiar ou enviar no WhatsApp, com a chave Pix se você preencher."}}, {"@type": "Question", "name": "Posso cobrar multa e juros no fiado?", "acceptedAnswer": {"@type": "Answer", "text": "Pode, desde que tenha sido combinado com o cliente na hora da venda. Para venda ao consumidor, a multa por atraso é limitada a 2% do valor. Os juros mais comuns no comércio são de 1% ao mês, proporcionais aos dias de atraso."}}, {"@type": "Question", "name": "E se o cliente não pagar o fiado?", "acceptedAnswer": {"@type": "Answer", "text": "Comece com a cobrança educada e ofereça dividir o valor em partes — quem está apertado costuma aceitar um combinado. Guarde o registro da compra (data, item e valor) e evite vender fiado de novo para quem está em atraso."}}, {"@type": "Question", "name": "A calculadora guarda os dados que eu digito?", "acceptedAnswer": {"@type": "Answer", "text": "Não. A conta é feita no seu próprio celular ou computador. Nome, valor e chave Pix não são enviados para nenhum servidor."}}]}]</script>
 </head>
