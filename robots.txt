@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+
 Sitemap: https://fiadosobcontrole.jameson.tec.br/sitemap.xml

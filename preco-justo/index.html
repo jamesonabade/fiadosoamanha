@@ -1,0 +1,2415 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preço justo — calculadora de margem de lucro grátis | Fiado sob controle</title>
+  <meta name="description" content="Descubra o preço de venda certo a partir do custo, da margem que você quer ganhar e das taxas de cartão ou marketplace. Sem vender no prejuízo." />
+  <link rel="canonical" href="https://fiadosobcontrole.jameson.tec.br/preco-justo/" />
+  <meta name="google-site-verification" content="5uk9IT4t0QVmsXDDpdWDHl495wMgGFITZZM2IejI6OA" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Fiado sob controle" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Preço justo — calculadora de margem de lucro grátis | Fiado sob controle" />
+  <meta property="og:description" content="Descubra o preço de venda certo a partir do custo, da margem que você quer ganhar e das taxas de cartão ou marketplace. Sem vender no prejuízo." />
+  <meta property="og:url" content="https://fiadosobcontrole.jameson.tec.br/preco-justo/" />
+  <meta property="og:image" content="https://fiadosobcontrole.jameson.tec.br/carrossel/slide-1-calculadora.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Preço justo — calculadora de margem de lucro grátis | Fiado sob controle" />
+  <meta name="twitter:description" content="Descubra o preço de venda certo a partir do custo, da margem que você quer ganhar e das taxas de cartão ou marketplace. Sem vender no prejuízo." />
+  <meta name="twitter:image" content="https://fiadosobcontrole.jameson.tec.br/carrossel/slide-1-calculadora.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4ZG27JTEGC"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-4ZG27JTEGC');
+  </script>
+  <style>
+    :root {
+      --bg: #FAF6EE;
+      --card: #FFFFFF;
+      --text: #1C2A1E;
+      --secondary: #5A6B5C;
+      --green: #1E7A46;
+      --green-dark: #166138;
+      --amber: #E8A13A;
+      --border: #E3DCCB;
+
+      --shadow-card: 0 2px 12px rgba(28, 42, 30, 0.08);
+      --shadow-btn: 0 6px 16px rgba(30, 122, 70, 0.24);
+
+      --font-display: "Fraunces", Georgia, serif;
+      --font-body: "Instrument Sans", system-ui, sans-serif;
+      --ease-reveal: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-body);
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.55;
+      color: var(--text);
+      background-color: var(--bg);
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    button, input, textarea {
+      font-family: inherit;
+    }
+
+    /* ============================================================
+       TIPOGRAFIA E ESCALA OFICIAL
+    ============================================================ */
+    h1, .t-h1 {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 600;
+      line-height: 1.16;
+      color: var(--text);
+      text-wrap: balance;
+    }
+
+    h2, .t-h2 {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--text);
+      text-wrap: balance;
+    }
+
+    h3, .t-h3 {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--text);
+    }
+
+    .t-body {
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--secondary);
+    }
+
+    .t-small {
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--secondary);
+    }
+
+    .t-legend {
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.3;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    /* ============================================================
+       MENU NO TOPO + CABEÇALHO DINÂMICO (NAS 3 PÁGINAS, NO FLUXO)
+    ============================================================ */
+    .site-header {
+      background-color: var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .site-bar {
+      height: 56px;
+      padding: 0 12px 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background-color: var(--bg);
+    }
+
+    .site-logo {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--text);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      min-height: 48px;
+    }
+
+    .nav-toggle {
+      width: 48px;
+      height: 48px;
+      border: 1px solid transparent;
+      border-radius: 12px;
+      background-color: transparent;
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background-color 150ms ease, border-color 150ms ease, transform 150ms ease;
+    }
+
+    .nav-toggle:hover,
+    .nav-toggle:focus-visible {
+      background-color: var(--card);
+      border-color: var(--border);
+      outline: none;
+    }
+
+    .nav-toggle:active {
+      transform: scale(0.98);
+    }
+
+    .nav-toggle .icon-close {
+      display: none;
+    }
+
+    .nav-toggle[aria-expanded="true"] .icon-menu {
+      display: none;
+    }
+
+    .nav-toggle[aria-expanded="true"] .icon-close {
+      display: block;
+    }
+
+    /* Painel no fluxo: empurra o conteúdo abaixo, nunca flutua sobre botões */
+    .nav-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      background-color: var(--card);
+      transition: grid-template-rows 200ms ease;
+    }
+
+    .nav-panel.is-open {
+      grid-template-rows: 1fr;
+      border-top: 1px solid var(--border);
+    }
+
+    .nav-panel-inner {
+      overflow: hidden;
+    }
+
+    .nav-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      padding: 8px 0;
+    }
+
+    .nav-link {
+      display: flex;
+      align-items: center;
+      min-height: 48px;
+      padding: 0 20px;
+      color: var(--text);
+      font-size: 16px;
+      font-weight: 500;
+      text-decoration: none;
+      border-left: 4px solid transparent;
+      transition: background-color 150ms ease, color 150ms ease;
+    }
+
+    .nav-link:hover,
+    .nav-link:focus-visible {
+      background-color: var(--bg);
+      color: var(--green);
+      outline: none;
+    }
+
+    .nav-link.is-active {
+      color: var(--green);
+      font-weight: 700;
+      border-left-color: var(--green);
+      background-color: var(--bg);
+    }
+
+    /* Cabeçalho dinâmico por página */
+    .page-dynamic-header {
+      padding: 16px 20px 20px;
+      background-color: var(--bg);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    /* ============================================================
+       CARROSSEL AUTOMÁTICO (PÁGINA A)
+    ============================================================ */
+    .carousel {
+      position: relative;
+      width: 100%;
+      height: 300px;
+      border-radius: 0 0 24px 24px;
+      overflow: hidden;
+      background-color: var(--green-dark);
+      user-select: none;
+      touch-action: pan-y;
+    }
+
+    .carousel:focus-visible {
+      outline: 2px solid var(--green);
+      outline-offset: -2px;
+    }
+
+    .carousel-track {
+      display: grid;
+      width: 100%;
+      height: 300px;
+    }
+
+    .carousel-slide {
+      grid-area: 1 / 1;
+      position: relative;
+      display: grid;
+      width: 100%;
+      height: 300px;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      cursor: pointer;
+      transition: opacity 700ms ease;
+    }
+
+    .carousel-slide:focus-visible {
+      outline: 3px solid var(--amber);
+      outline-offset: -3px;
+      border-radius: 0 0 24px 24px;
+    }
+
+    .carousel-slide.is-active {
+      opacity: 1;
+      pointer-events: auto;
+      z-index: 2;
+    }
+
+    .carousel-fallback {
+      grid-area: 1 / 1;
+      width: 100%;
+      height: 300px;
+      background: linear-gradient(135deg, #166138 0%, #1E7A46 64%, #E8A13A 100%);
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding-top: 32px;
+      color: rgba(255, 255, 255, 0.55);
+    }
+
+    .carousel-slide--solid .carousel-fallback {
+      background: #166138;
+      color: rgba(255, 255, 255, 0.92);
+      padding-top: 32px;
+    }
+
+    .carousel-img {
+      grid-area: 1 / 1;
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      display: block;
+      transform: scale(1);
+      transform-origin: center center;
+    }
+
+    .carousel-img.is-error {
+      display: none;
+    }
+
+    @keyframes kenBurnsZoom {
+      from {
+        transform: scale(1);
+      }
+      to {
+        transform: scale(1.06);
+      }
+    }
+
+    .carousel-slide.is-active .carousel-img {
+      animation: kenBurnsZoom 4000ms linear forwards;
+    }
+
+    /* Degradê forte para contraste: 70% da altura do slide */
+    .carousel-gradient {
+      grid-area: 1 / 1;
+      align-self: end;
+      width: 100%;
+      height: 70%;
+      background: linear-gradient(
+        to top,
+        rgba(16, 30, 20, 0.92) 0%,
+        rgba(16, 30, 20, 0.62) 45%,
+        rgba(16, 30, 20, 0) 100%
+      );
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    /* Sobreposição permitida: título e frase sobre o degradê */
+    .carousel-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 32px;
+      z-index: 3;
+      padding: 20px 20px 8px;
+      text-align: left;
+      pointer-events: none;
+    }
+
+    .carousel-title {
+      font-family: var(--font-display);
+      font-size: 26px;
+      font-weight: 600;
+      line-height: 1.15;
+      color: var(--card);
+      margin-bottom: 4px;
+      text-wrap: balance;
+      text-shadow: 0 1px 12px rgba(16, 30, 20, 0.65);
+    }
+
+    .carousel-desc {
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 400;
+      line-height: 1.38;
+      color: rgba(255, 255, 255, 0.94);
+      text-shadow: 0 1px 12px rgba(16, 30, 20, 0.65);
+    }
+
+    .carousel-hint {
+      position: absolute;
+      right: 20px;
+      bottom: 10px;
+      z-index: 4;
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background-color: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      font-family: var(--font-body);
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.25;
+      color: rgba(255, 255, 255, 0.96);
+      pointer-events: none;
+      transition: background-color 150ms ease, border-color 150ms ease;
+    }
+
+    .carousel-slide:hover .carousel-hint,
+    .carousel-slide:focus-visible .carousel-hint {
+      background-color: rgba(255, 255, 255, 0.28);
+      border-color: rgba(255, 255, 255, 0.65);
+    }
+
+    /* Setas circulares 36px nas laterais (área de toque 48px), acima do título */
+    .carousel-arrow {
+      position: absolute;
+      top: 64px;
+      transform: translateY(-50%);
+      z-index: 5;
+      width: 48px;
+      height: 48px;
+      padding: 6px;
+      border: none;
+      background-color: transparent;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 150ms ease;
+    }
+
+    .carousel-arrow--prev {
+      left: 6px;
+    }
+
+    .carousel-arrow--next {
+      right: 6px;
+    }
+
+    .carousel-arrow-circle {
+      width: 36px;
+      height: 36px;
+      border-radius: 999px;
+      background-color: rgba(255, 255, 255, 0.92);
+      color: var(--green);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-card);
+      transition: background-color 150ms ease, color 150ms ease;
+    }
+
+    .carousel-arrow:hover .carousel-arrow-circle,
+    .carousel-arrow:focus-visible .carousel-arrow-circle {
+      background-color: var(--card);
+      color: var(--green-dark);
+    }
+
+    .carousel-arrow:focus-visible {
+      outline: 2px solid var(--card);
+      outline-offset: -4px;
+      border-radius: 999px;
+    }
+
+    .carousel-arrow:active {
+      transform: translateY(-50%) scale(0.98);
+    }
+
+    /* Pontinhos abaixo da legenda */
+    .carousel-dots {
+      position: absolute;
+      left: 20px;
+      bottom: 8px;
+      z-index: 5;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .carousel-dot {
+      border: none;
+      background-color: transparent;
+      padding: 8px 0;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .carousel-dot-pill {
+      display: block;
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background-color: rgba(255, 255, 255, 0.45);
+      transition: width 200ms ease, background-color 200ms ease;
+    }
+
+    .carousel-dot.is-active .carousel-dot-pill {
+      width: 24px;
+      background-color: var(--card);
+    }
+
+    .carousel-dot:focus-visible {
+      outline: 2px solid var(--card);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    /* Barra de progresso âmbar 3px */
+    .carousel-progress {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 3px;
+      z-index: 6;
+      background-color: rgba(255, 255, 255, 0.22);
+      pointer-events: none;
+    }
+
+    .carousel-progress-bar {
+      width: 0%;
+      height: 100%;
+      background-color: var(--amber);
+      animation: progressBarFill 4000ms linear forwards;
+    }
+
+    @keyframes progressBarFill {
+      from {
+        width: 0%;
+      }
+      to {
+        width: 100%;
+      }
+    }
+
+    .carousel.is-paused .carousel-progress-bar {
+      animation: none;
+      width: 0%;
+    }
+
+    /* ============================================================
+       CONTEÚDO DAS PÁGINAS, CARDS, CAMPOS E BOTÕES
+    ============================================================ */
+    .page-body {
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      scroll-margin-top: 20px;
+    }
+
+    .card--radius-20 {
+      border-radius: 20px;
+    }
+
+    .badge-amber {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background-color: var(--amber);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.3;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .stack-8 {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .stack-12 {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .stack-16 {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .field-label {
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.45;
+      color: var(--text);
+    }
+
+    .field-input {
+      width: 100%;
+      height: 52px;
+      padding: 0 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background-color: var(--bg);
+      color: var(--text);
+      font-size: 16px;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      transition: border-color 150ms ease, background-color 150ms ease;
+    }
+
+    .field-input:focus {
+      outline: none;
+      border-color: var(--green);
+      background-color: var(--card);
+    }
+
+    .field-hint {
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--secondary);
+    }
+
+    .form-notice {
+      padding: 12px 16px;
+      border-radius: 12px;
+      background-color: var(--bg);
+      border-left: 4px solid var(--green-dark);
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    /* Botões */
+    .btn {
+      width: 100%;
+      min-height: 56px;
+      padding: 12px 20px;
+      border-radius: 16px;
+      border: none;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.25;
+      text-decoration: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-align: center;
+      transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease, transform 150ms ease;
+    }
+
+    .btn:focus-visible {
+      outline: 2px solid var(--text);
+      outline-offset: 2px;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background-color: var(--green);
+      color: var(--card);
+      box-shadow: var(--shadow-btn);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--green-dark);
+    }
+
+    .btn-action {
+      min-height: 52px;
+      border-radius: 14px;
+    }
+
+    .btn-offer {
+      min-height: 54px;
+      padding: 12px 12px;
+      border-radius: 14px;
+      font-size: 15px;
+      white-space: nowrap;
+    }
+
+    .btn-outline {
+      background-color: var(--card);
+      color: var(--green);
+      border: 1.5px solid var(--green);
+      box-shadow: none;
+    }
+
+    .btn-outline:hover {
+      background-color: var(--bg);
+      border-color: var(--green-dark);
+      color: var(--green-dark);
+    }
+
+    /* Destaque temporário ao navegar pelo carrossel ou ganchos (~1,2s) */
+    .nav-highlight-target {
+      transition: box-shadow 260ms ease, outline-color 260ms ease;
+    }
+
+    .is-nav-highlight {
+      outline: 3px solid var(--green);
+      outline-offset: 3px;
+      box-shadow: 0 0 0 6px rgba(30, 122, 70, 0.18), 0 8px 24px rgba(30, 122, 70, 0.2);
+    }
+
+    /* ============================================================
+       RESULTADO DA CALCULADORA, MENSAGEM ELÁSTICA E PIX (PÁGINA A)
+    ============================================================ */
+    .result-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+
+    .result-row-label {
+      color: var(--secondary);
+    }
+
+    .result-row-value {
+      color: var(--text);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+    }
+
+    .result-total-block {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .result-total-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--secondary);
+    }
+
+    .result-total-value {
+      font-family: var(--font-display);
+      font-size: 34px;
+      font-weight: 600;
+      line-height: 1.12;
+      color: var(--green);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Caixa da mensagem elástica: cresce com o texto, nunca corta linha */
+    .message-box {
+      width: 100%;
+      padding: 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background-color: var(--bg);
+      color: var(--text);
+      font-size: 15px;
+      line-height: 1.5;
+      white-space: pre-wrap;
+      overflow-wrap: break-word;
+      word-break: break-word;
+    }
+
+    .pix-output {
+      padding: 16px;
+      border-radius: 12px;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .pix-code {
+      font-size: 12px;
+      line-height: 1.5;
+      color: var(--text);
+      word-break: break-all;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Ganchos de transição entre páginas */
+    .hook-card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .hook-card--main {
+      border-top: 4px solid var(--green);
+    }
+
+    .hook-card--minor {
+      border-radius: 20px;
+      gap: 12px;
+    }
+
+    .hook-card .btn {
+      padding: 12px 12px;
+      font-size: 15px;
+      white-space: nowrap;
+    }
+
+    /* ============================================================
+       PÁGINA B — PREÇO JUSTO (RESULTADO E EXEMPLO COMENTADO)
+    ============================================================ */
+    .margin-result {
+      padding: 16px;
+      border-radius: 16px;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .margin-price {
+      font-family: var(--font-display);
+      font-size: 34px;
+      font-weight: 600;
+      line-height: 1.12;
+      color: var(--green);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .example-callout {
+      padding: 16px;
+      border-radius: 16px;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    /* ============================================================
+       PÁGINA C — HERO, TABELA PRÉVIA, PASSOS, OFERTAS E FAQ
+    ============================================================ */
+    .hero-legend {
+      color: var(--green);
+    }
+
+    /* Tabela prévia da planilha */
+    .sheet-preview-card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    .sheet-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .sheet-table thead th {
+      background-color: var(--bg);
+      color: var(--secondary);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      text-align: left;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .sheet-table thead th:nth-child(2),
+    .sheet-table tbody td:nth-child(2),
+    .sheet-table tfoot td:nth-child(2),
+    .sheet-table thead th:nth-child(3),
+    .sheet-table tbody td:nth-child(3),
+    .sheet-table tfoot td:nth-child(3) {
+      text-align: right;
+    }
+
+    .sheet-table tbody td {
+      padding: 12px 16px;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .sheet-table tbody tr:nth-child(odd) {
+      background-color: var(--card);
+    }
+
+    .sheet-table tbody tr:nth-child(even) {
+      background-color: var(--bg);
+    }
+
+    .sheet-table tfoot td {
+      padding: 16px;
+      background-color: var(--bg);
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .sheet-total-value {
+      color: var(--green);
+      font-size: 16px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Passos numerados (círculos verdes 32px) */
+    .steps-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .step-item {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 16px 20px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .step-circle {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      background-color: var(--green);
+      color: var(--card);
+      font-size: 14px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .step-content {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    /* Ofertas (exclusivo da Página C) */
+    .offers-section {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      scroll-margin-top: 20px;
+    }
+
+    .offer-card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      transition: transform 200ms ease, border-color 200ms ease;
+    }
+
+    .offer-card:hover {
+      transform: translateY(-2px);
+    }
+
+    .offer-card--featured {
+      border: 2px solid var(--green);
+    }
+
+    .offer-price-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .offer-price {
+      font-family: var(--font-display);
+      font-size: 34px;
+      font-weight: 600;
+      line-height: 1.12;
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .offer-once {
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.45;
+      color: var(--green);
+    }
+
+    .offer-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .offer-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 15px;
+      line-height: 1.45;
+      color: var(--text);
+    }
+
+    .offer-check {
+      color: var(--green);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* FAQ Acordeão */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    .faq-item summary {
+      list-style: none;
+      min-height: 48px;
+      padding: 12px 16px;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: var(--text);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary:focus-visible {
+      outline: 2px solid var(--green);
+      outline-offset: -2px;
+    }
+
+    .faq-chevron {
+      color: var(--green);
+      flex-shrink: 0;
+      transition: transform 200ms ease;
+    }
+
+    .faq-item[open] .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      padding: 0 16px 16px;
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--secondary);
+    }
+
+    /* ============================================================
+       AJUDA, SOBRE E RODAPÉ (NAS 3 PÁGINAS)
+    ============================================================ */
+    .info-section {
+      padding: 20px;
+      border-radius: 20px;
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      scroll-margin-top: 20px;
+    }
+
+    .info-lines {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--secondary);
+    }
+
+    .info-lines strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .inline-mail {
+      color: var(--green);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    .site-footer {
+      background-color: var(--text);
+      color: var(--bg);
+      padding: 28px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .site-footer-brand {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--bg);
+    }
+
+    .site-footer-text {
+      font-size: 14px;
+      line-height: 1.45;
+      color: rgba(250, 246, 238, 0.9);
+    }
+
+    .site-footer-mail {
+      display: inline-flex;
+      align-items: center;
+      min-height: 48px;
+      color: var(--bg);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    /* ============================================================
+       ANIMAÇÃO: FADE-UP ÚNICO CONCEITO (500ms, threshold 0.15)
+       Visível por padrão; animação apenas como realce ao observar.
+    ============================================================ */
+    [data-reveal] {
+      opacity: 1;
+      transform: none;
+    }
+
+    @keyframes fadeUpReveal {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    [data-reveal].reveal-animate {
+      animation: fadeUpReveal 500ms var(--ease-reveal) both;
+    }
+
+    /* ============================================================
+       REDUCED MOTION (DESLIGA ANIMAÇÕES E AUTOPLAY)
+    ============================================================ */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+      }
+
+      .carousel-slide.is-active .carousel-img {
+        animation: none !important;
+        transform: scale(1);
+      }
+
+      .carousel-progress-bar {
+        animation: none !important;
+        width: 0% !important;
+      }
+
+      [data-reveal],
+      [data-reveal].reveal-animate {
+        opacity: 1 !important;
+        transform: none !important;
+        animation: none !important;
+      }
+
+      .offer-card:hover,
+      .btn:active,
+      .carousel-arrow:active {
+        transform: none !important;
+      }
+    }
+
+    /* ============================================================
+       PRODUÇÃO — LARGURA REAL RESPONSIVA (mobile-first)
+    ============================================================ */
+    .page-shell {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .site-footer-inner {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    /* Carrossel acompanha a largura real; altura maior no desktop */
+    .carousel-track, .carousel-slide, .carousel-fallback, .carousel-img { height: 100%; }
+    /* Prévia da planilha: valores nunca quebram em duas linhas */
+    .sheet-table th:nth-child(2), .sheet-table td:nth-child(2),
+    .sheet-table th:nth-child(3), .sheet-table td:nth-child(3),
+    .sheet-table tfoot td { white-space: nowrap; }
+    .sheet-table tbody td, .sheet-table thead th { padding: 12px; }
+    .sheet-table tfoot td { padding: 16px 12px; }
+    .result-row-value { white-space: nowrap; }
+    .hook-card .btn, .btn-offer { white-space: normal; }
+    .info-section .t-body { font-size: 15px; }
+    .info-section a { color: var(--green); font-weight: 600; }
+
+    @media (min-width: 768px) {
+      h1, .t-h1 { font-size: 36px; }
+      h2, .t-h2 { font-size: 28px; }
+      .carousel { height: 380px; border-radius: 24px; }
+      .carousel-slide:focus-visible { border-radius: 24px; }
+      .page-body { padding: 32px 24px 40px; gap: 28px; }
+      .page-dynamic-header { padding: 24px 24px 20px; }
+      .site-bar { padding: 0 12px 0 24px; }
+      .nav-link { padding: 0 24px; }
+      .site-footer { padding: 36px 24px; }
+    }
+    /* Menu aberto em linha no desktop (sem hambúrguer) */
+    @media (min-width: 860px) {
+      .nav-toggle { display: none; }
+      .nav-panel { grid-template-rows: 1fr; border-top: 1px solid var(--border); }
+      .nav-list { flex-direction: row; flex-wrap: wrap; padding: 4px 12px; }
+      .nav-link { border-left: none; border-bottom: 3px solid transparent; padding: 0 14px; }
+      .nav-link.is-active { border-bottom-color: var(--green); }
+    }
+    /* Página da planilha mais larga no desktop: ofertas em 3 colunas */
+    @media (min-width: 980px) {
+      body.page-planilha .page-shell, body.page-planilha .site-footer-inner { max-width: 1080px; }
+      body.page-planilha .site-header, body.page-planilha .page-dynamic-header {
+        max-width: 760px; margin-left: auto; margin-right: auto; width: 100%;
+      }
+      body.page-planilha .page-body > *:not(.offers-section) {
+        max-width: 760px; width: 100%; margin-left: auto; margin-right: auto;
+      }
+      body.page-planilha .offers-section { display: grid; grid-template-columns: repeat(3, 1fr); align-items: stretch; }
+      body.page-planilha .offers-section > .stack-8 { grid-column: 1 / -1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+<!-- Menu no topo (Preço justo ativo) -->
+          <header class="site-header">
+            <div class="site-bar">
+              <a class="site-logo" href="/">Fiado sob controle</a>
+              <button
+                type="button"
+                class="nav-toggle"
+                aria-expanded="false"
+                aria-controls="menu-principal"
+                aria-label="Abrir menu"
+                data-menu-toggle="menu-principal"
+              >
+                <svg class="icon-menu" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="4" y1="6" x2="20" y2="6"></line>
+                  <line x1="4" y1="12" x2="20" y2="12"></line>
+                  <line x1="4" y1="18" x2="20" y2="18"></line>
+                </svg>
+                <svg class="icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                </svg>
+              </button>
+            </div>
+            <nav class="nav-panel" id="menu-principal" aria-label="Navegação principal">
+              <div class="nav-panel-inner">
+                <ul class="nav-list">
+                  <li><a class="nav-link" href="/">Home</a></li>
+                  <li><a class="nav-link" href="/#calculadora">Calculadora</a></li>
+                  <li><a class="nav-link is-active" href="/preco-justo/" aria-current="page">Preço justo</a></li>
+                  <li><a class="nav-link" href="/fiado-sob-controle/">Planilha</a></li>
+                  <li><a class="nav-link" href="/ajuda/">Ajuda</a></li>
+                  <li><a class="nav-link" href="/sobre/">Sobre</a></li>
+                </ul>
+              </div>
+            </nav>
+          </header>
+
+          <!-- Cabeçalho dinâmico Página B -->
+          <div class="page-dynamic-header">
+            <span class="badge-amber">SEM VENDER NO PREJUÍZO</span>
+            <h1>Preço justo</h1>
+          </div>
+
+          <div class="page-body">
+
+            <!-- Frase do problema -->
+            <p class="t-body">Preço no chute come seu lucro. Aqui você descobre o preço de venda com a margem que quer ganhar, já contando as taxas.</p>
+
+            <!-- Calculadora de margem (card igual ao da Página A) -->
+            <section class="card" id="calculadora" aria-labelledby="titulo-calc-margem" data-reveal>
+              <div class="stack-8">
+                <h2 id="titulo-calc-margem">Calculadora de margem</h2>
+                <p class="t-body">Preencha custo, margem desejada e taxas para descobrir o preço de venda certo.</p>
+              </div>
+
+              <form class="stack-16" id="margem-form" novalidate>
+                <div class="field-group">
+                  <label class="field-label" for="m-custo">Custo do produto (R$)</label>
+                  <input class="field-input" id="m-custo" type="text" inputmode="decimal" value="35,00" autocomplete="off" />
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="m-margem">Margem desejada (%)</label>
+                  <input class="field-input" id="m-margem" type="text" inputmode="decimal" value="25" autocomplete="off" />
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="m-taxas">Taxas — cartão/marketplace (%)</label>
+                  <input class="field-input" id="m-taxas" type="text" inputmode="decimal" value="5" autocomplete="off" />
+                </div>
+
+                <p class="form-notice" id="margem-error" hidden role="alert"></p>
+
+                <button type="submit" class="btn btn-primary">Calcular preço de venda</button>
+              </form>
+
+              <div class="margin-result" id="margem-resultado" aria-live="polite">
+                <div class="result-total-block">
+                  <span class="result-total-label">Preço de venda sugerido</span>
+                  <p class="margin-price" id="m-res-preco">R$ 50,00</p>
+                </div>
+                <div class="result-row">
+                  <span class="result-row-label">Lucro líquido por venda</span>
+                  <span class="result-row-value" id="m-res-lucro">R$ 12,50</span>
+                </div>
+                <div class="result-row">
+                  <span class="result-row-label" id="m-res-taxas-label">Taxas (5% sobre o preço)</span>
+                  <span class="result-row-value" id="m-res-taxas">R$ 2,50</span>
+                </div>
+                <div class="result-row">
+                  <span class="result-row-label">Custo do produto</span>
+                  <span class="result-row-value" id="m-res-custo">R$ 35,00</span>
+                </div>
+              </div>
+            </section>
+
+            <!-- Conteúdo próprio: Como funciona em 3 passos -->
+            <section class="stack-16" aria-labelledby="titulo-passos-b" data-reveal>
+              <h2 id="titulo-passos-b">Como funciona</h2>
+              <ol class="steps-list">
+                <li class="step-item">
+                  <span class="step-circle" aria-hidden="true">1</span>
+                  <div class="step-content">
+                    <h3>Coloque o custo real</h3>
+                    <p class="t-small">Digite quanto você paga para comprar ou produzir o item.</p>
+                  </div>
+                </li>
+                <li class="step-item">
+                  <span class="step-circle" aria-hidden="true">2</span>
+                  <div class="step-content">
+                    <h3>Escolha margem e taxas</h3>
+                    <p class="t-small">Informe o percentual que quer lucrar e a taxa de cartão ou marketplace.</p>
+                  </div>
+                </li>
+                <li class="step-item">
+                  <span class="step-circle" aria-hidden="true">3</span>
+                  <div class="step-content">
+                    <h3>Confira o preço final</h3>
+                    <p class="t-small">A conta divide o custo pelo que sobra depois da margem e das taxas, sem comer seu ganho.</p>
+                  </div>
+                </li>
+              </ol>
+            </section>
+
+            <!-- Exemplo comentado -->
+            <section class="card card--radius-20" aria-labelledby="titulo-exemplo-b" data-reveal>
+              <h3 id="titulo-exemplo-b">Exemplo na prática</h3>
+              <p class="example-callout">Produto de R$ 35,00, margem de 25% e taxa de 5% → venda a R$ 50,00 e fique com R$ 12,50 por venda.</p>
+              <div class="result-rows" style="padding-bottom: 0; border-bottom: none;">
+                <div class="result-row">
+                  <span class="result-row-label">Reposição do produto</span>
+                  <span class="result-row-value">R$ 35,00</span>
+                </div>
+                <div class="result-row">
+                  <span class="result-row-label">Taxa (5% de R$ 50,00)</span>
+                  <span class="result-row-value">R$ 2,50</span>
+                </div>
+                <div class="result-row">
+                  <span class="result-row-label">Seu lucro (25% de R$ 50,00)</span>
+                  <span class="result-row-value">R$ 12,50</span>
+                </div>
+              </div>
+            </section>
+
+            <!-- Ganchos no fim da Página B (sem preço de oferta) -->
+            <section class="hook-card hook-card--main" aria-labelledby="titulo-cta-fiado-b" data-reveal>
+              <div class="stack-8">
+                <h3 id="titulo-cta-fiado-b">Preço certo não adianta se o cliente atrasa e você não cobra.</h3>
+                <p class="t-body">Calcule multa e juros do fiado atrasado em segundos e gere uma mensagem pronta e educada para enviar no WhatsApp.</p>
+              </div>
+              <a class="btn btn-primary" href="/#calculadora">Calcular um fiado atrasado →</a>
+            </section>
+
+            <section class="hook-card hook-card--minor" aria-labelledby="titulo-cta-planilha-b" data-reveal>
+              <h3 id="titulo-cta-planilha-b">Para não perder nenhum fiado:</h3>
+              <a class="btn btn-outline btn-action" href="/fiado-sob-controle/">Conhecer a planilha →</a>
+            </section>
+
+
+          </div>
+
+          </div>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+            <p class="site-footer-brand">Fiado sob controle</p>
+            <p class="site-footer-text">Fiado sob controle — feito para pequeno comerciante.</p>
+            <a class="site-footer-mail" href="mailto:fiadosobcontrole@gmail.com">fiadosobcontrole@gmail.com</a>
+              </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+      let prefersReducedMotion = motionQuery.matches;
+
+      /* ============================================================
+         UTILITÁRIOS PT-BR
+      ============================================================ */
+      function formatBRL(value) {
+        const num = Number.isFinite(value) ? value : 0;
+        return num.toLocaleString("pt-BR", {
+          style: "currency",
+          currency: "BRL"
+        });
+      }
+
+      function formatDecimalBR(value) {
+        const num = Number.isFinite(value) ? value : 0;
+        return num.toLocaleString("pt-BR", {
+          minimumFractionDigits: 2,
+          maximumFractionDigits: 2
+        });
+      }
+
+      function parseBRNumber(str) {
+        if (typeof str !== "string") return NaN;
+        const trimmed = str.trim().replace(/\s+/g, "");
+        if (!trimmed) return NaN;
+        if (trimmed.indexOf(",") !== -1) {
+          return Number(trimmed.replace(/\./g, "").replace(",", "."));
+        }
+        return Number(trimmed);
+      }
+
+      function toISODateLocal(dateObj) {
+        const y = dateObj.getFullYear();
+        const m = String(dateObj.getMonth() + 1).padStart(2, "0");
+        const d = String(dateObj.getDate()).padStart(2, "0");
+        return y + "-" + m + "-" + d;
+      }
+
+      function formatDateBR(dateObj) {
+        const d = String(dateObj.getDate()).padStart(2, "0");
+        const m = String(dateObj.getMonth() + 1).padStart(2, "0");
+        const y = dateObj.getFullYear();
+        return d + "/" + m + "/" + y;
+      }
+
+      function animateBRLCount(el, targetValue, durationMs) {
+        if (!el) return;
+        const finalText = formatBRL(targetValue);
+        if (prefersReducedMotion) {
+          el.textContent = finalText;
+          return;
+        }
+        const duration = durationMs || 600;
+        const startTime = performance.now();
+        function step(now) {
+          const t = Math.min(1, (now - startTime) / duration);
+          const eased = 1 - Math.pow(1 - t, 3);
+          el.textContent = formatBRL(targetValue * eased);
+          if (t < 1) {
+            requestAnimationFrame(step);
+          } else {
+            el.textContent = finalText;
+          }
+        }
+        requestAnimationFrame(step);
+      }
+
+      function copyToClipboard(text, btn, defaultLabel, copiedLabel) {
+        function showFeedback() {
+          const label = btn.querySelector("span") || btn;
+          label.textContent = copiedLabel;
+          window.setTimeout(function () {
+            label.textContent = defaultLabel;
+          }, 2200);
+        }
+        function fallbackCopy() {
+          const area = document.createElement("textarea");
+          area.value = text;
+          area.setAttribute("readonly", "");
+          area.style.position = "fixed";
+          area.style.opacity = "0";
+          document.body.appendChild(area);
+          area.select();
+          try {
+            document.execCommand("copy");
+          } catch (_) {}
+          document.body.removeChild(area);
+          showFeedback();
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(showFeedback).catch(fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
+      }
+
+      /* ============================================================
+         FALLBACK DE IMAGENS DO CARROSSEL
+      ============================================================ */
+      document.querySelectorAll("[data-fallback-img]").forEach(function (img) {
+        img.addEventListener("error", function () {
+          img.classList.add("is-error");
+        });
+        if (img.complete && img.naturalWidth === 0) {
+          img.classList.add("is-error");
+        }
+      });
+
+      /* ============================================================
+         MENU HAMBÚRGUER NO FLUXO (PÁGINAS A, B E C)
+      ============================================================ */
+      document.querySelectorAll("[data-menu-toggle]").forEach(function (btn) {
+        const panelId = btn.getAttribute("data-menu-toggle");
+        const panel = document.getElementById(panelId);
+        if (!panel) return;
+
+        const links = Array.from(panel.querySelectorAll("a"));
+
+        function setOpen(open) {
+          btn.setAttribute("aria-expanded", open ? "true" : "false");
+          panel.classList.toggle("is-open", open);
+          const desktop = window.matchMedia("(min-width: 860px)").matches;
+          links.forEach(function (link) {
+            link.setAttribute("tabindex", open || desktop ? "0" : "-1");
+          });
+        }
+
+        setOpen(false);
+
+        btn.addEventListener("click", function () {
+          const isOpen = btn.getAttribute("aria-expanded") === "true";
+          setOpen(!isOpen);
+        });
+
+        links.forEach(function (link) {
+          link.addEventListener("click", function () {
+            setOpen(false);
+          });
+        });
+      });
+
+      /* ============================================================
+         NAVEGAÇÃO SUAVE E DESTAQUE TEMPORÁRIO (~1,2s)
+      ============================================================ */
+      const highlightTimers = new WeakMap();
+
+      function navigateAndHighlight(targetSelector) {
+        if (!targetSelector) return;
+        const target = document.querySelector(targetSelector);
+        if (!target) return;
+
+        target.scrollIntoView({
+          behavior: prefersReducedMotion ? "auto" : "smooth",
+          block: "start"
+        });
+
+        const visualTarget = target;
+
+        visualTarget.classList.add("nav-highlight-target");
+        visualTarget.classList.remove("is-nav-highlight");
+        void visualTarget.offsetWidth;
+        visualTarget.classList.add("is-nav-highlight");
+
+        const prevTimer = highlightTimers.get(visualTarget);
+        if (prevTimer) {
+          window.clearTimeout(prevTimer);
+        }
+        const timerId = window.setTimeout(function () {
+          visualTarget.classList.remove("is-nav-highlight");
+          highlightTimers.delete(visualTarget);
+        }, 1200);
+        highlightTimers.set(visualTarget, timerId);
+      }
+
+      document.querySelectorAll("[data-hook-nav]").forEach(function (link) {
+        link.addEventListener("click", function (e) {
+          const targetSelector = link.getAttribute("data-hook-nav") || link.getAttribute("href");
+          if (!targetSelector || targetSelector.charAt(0) !== "#") return;
+          e.preventDefault();
+          navigateAndHighlight(targetSelector);
+        });
+      });
+
+      /* ============================================================
+         CARROSSEL AUTOMÁTICO (PÁGINA A)
+      ============================================================ */
+      (function initCarousel() {
+        const root = document.querySelector("[data-carousel]");
+        if (!root) return;
+
+        const slides = Array.from(root.querySelectorAll(".carousel-slide"));
+        const dots = Array.from(root.querySelectorAll(".carousel-dot"));
+        const prevBtn = root.querySelector(".carousel-arrow--prev");
+        const nextBtn = root.querySelector(".carousel-arrow--next");
+        const progressBar = root.querySelector(".carousel-progress-bar");
+
+        const AUTOPLAY_MS = 4000;
+        const RESUME_MS = 6000;
+        const DRAG_THRESHOLD = 10;
+
+        let currentIndex = 0;
+        let autoplayTimer = null;
+        let resumeTimer = null;
+        let isPaused = false;
+        let isHovered = false;
+        let isFocused = false;
+        let isDragging = false;
+        let suppressClickUntil = 0;
+
+        function restartProgress() {
+          if (!progressBar || prefersReducedMotion || isPaused) return;
+          progressBar.style.animation = "none";
+          void progressBar.offsetWidth;
+          progressBar.style.animation = "";
+        }
+
+        function restartKenBurns(slide) {
+          if (prefersReducedMotion) return;
+          const img = slide.querySelector(".carousel-img");
+          if (!img) return;
+          img.style.animation = "none";
+          void img.offsetWidth;
+          img.style.animation = "";
+        }
+
+        function goTo(index) {
+          const total = slides.length;
+          currentIndex = ((index % total) + total) % total;
+
+          slides.forEach(function (slide, idx) {
+            const active = idx === currentIndex;
+            slide.classList.toggle("is-active", active);
+            slide.setAttribute("aria-hidden", active ? "false" : "true");
+            slide.setAttribute("tabindex", active ? "0" : "-1");
+            if (active) restartKenBurns(slide);
+          });
+
+          dots.forEach(function (dot, idx) {
+            const active = idx === currentIndex;
+            dot.classList.toggle("is-active", active);
+            if (active) {
+              dot.setAttribute("aria-current", "true");
+            } else {
+              dot.removeAttribute("aria-current");
+            }
+          });
+
+          restartProgress();
+        }
+
+        function next() {
+          goTo(currentIndex + 1);
+        }
+
+        function pause() {
+          isPaused = true;
+          root.classList.add("is-paused");
+          if (autoplayTimer) {
+            window.clearInterval(autoplayTimer);
+            autoplayTimer = null;
+          }
+          if (resumeTimer) {
+            window.clearTimeout(resumeTimer);
+            resumeTimer = null;
+          }
+        }
+
+        function startAutoplay() {
+          if (prefersReducedMotion || document.hidden || isHovered || isFocused || isDragging) {
+            return;
+          }
+          isPaused = false;
+          root.classList.remove("is-paused");
+          restartProgress();
+          if (autoplayTimer) window.clearInterval(autoplayTimer);
+          autoplayTimer = window.setInterval(next, AUTOPLAY_MS);
+        }
+
+        function resume(delayMs) {
+          if (prefersReducedMotion) return;
+          if (resumeTimer) {
+            window.clearTimeout(resumeTimer);
+            resumeTimer = null;
+          }
+          const wait = typeof delayMs === "number" ? delayMs : RESUME_MS;
+          if (wait <= 0) {
+            startAutoplay();
+            return;
+          }
+          resumeTimer = window.setTimeout(function () {
+            resumeTimer = null;
+            startAutoplay();
+          }, wait);
+        }
+
+        if (prevBtn) {
+          prevBtn.addEventListener("click", function (e) {
+            e.stopPropagation();
+            pause();
+            goTo(currentIndex - 1);
+            resume(RESUME_MS);
+          });
+        }
+
+        if (nextBtn) {
+          nextBtn.addEventListener("click", function (e) {
+            e.stopPropagation();
+            pause();
+            next();
+            resume(RESUME_MS);
+          });
+        }
+
+        dots.forEach(function (dot) {
+          dot.addEventListener("click", function (e) {
+            e.stopPropagation();
+            const target = Number(dot.getAttribute("data-slide-to"));
+            if (!Number.isNaN(target)) {
+              pause();
+              goTo(target);
+              resume(RESUME_MS);
+            }
+          });
+        });
+
+        slides.forEach(function (slide, idx) {
+          slide.addEventListener("focus", function () {
+            if (idx !== currentIndex) {
+              pause();
+              goTo(idx);
+            }
+          });
+
+          slide.addEventListener("click", function (e) {
+            if (Date.now() < suppressClickUntil) {
+              e.preventDefault();
+              e.stopPropagation();
+              suppressClickUntil = 0;
+              return;
+            }
+            const targetSelector = slide.getAttribute("data-nav-target") || slide.getAttribute("href");
+            if (!targetSelector || targetSelector.charAt(0) !== "#") return;
+            e.preventDefault();
+            navigateAndHighlight(targetSelector);
+          });
+        });
+
+        root.addEventListener("mouseenter", function () {
+          isHovered = true;
+          pause();
+        });
+
+        root.addEventListener("mouseleave", function () {
+          isHovered = false;
+          resume(RESUME_MS);
+        });
+
+        root.addEventListener("focusin", function () {
+          isFocused = true;
+          pause();
+        });
+
+        root.addEventListener("focusout", function (e) {
+          if (!root.contains(e.relatedTarget)) {
+            isFocused = false;
+            resume(RESUME_MS);
+          }
+        });
+
+        document.addEventListener("visibilitychange", function () {
+          if (document.hidden) {
+            pause();
+          } else {
+            resume(RESUME_MS);
+          }
+        });
+
+        root.addEventListener("keydown", function (e) {
+          if (e.key === "ArrowRight") {
+            e.preventDefault();
+            const slideWasFocused = document.activeElement && document.activeElement.classList.contains("carousel-slide");
+            pause();
+            next();
+            if (slideWasFocused && slides[currentIndex]) {
+              slides[currentIndex].focus({ preventScroll: true });
+            }
+            resume(RESUME_MS);
+          } else if (e.key === "ArrowLeft") {
+            e.preventDefault();
+            const slideWasFocused = document.activeElement && document.activeElement.classList.contains("carousel-slide");
+            pause();
+            goTo(currentIndex - 1);
+            if (slideWasFocused && slides[currentIndex]) {
+              slides[currentIndex].focus({ preventScroll: true });
+            }
+            resume(RESUME_MS);
+          }
+        });
+
+        /* Arrastar com Pointer Events (distingue toque/clique de arrasto > 10px) */
+        let pointerId = null;
+        let startX = 0;
+        let startY = 0;
+        let didDrag = false;
+        let hasCapture = false;
+
+        root.addEventListener("click", function (e) {
+          if (Date.now() < suppressClickUntil) {
+            e.preventDefault();
+            e.stopPropagation();
+            suppressClickUntil = 0;
+          }
+        }, true);
+
+        root.addEventListener("pointerdown", function (e) {
+          if (e.target.closest("button")) return;
+          if (e.pointerType === "mouse" && e.button !== 0) return;
+          pointerId = e.pointerId;
+          startX = e.clientX;
+          startY = e.clientY;
+          isDragging = true;
+          didDrag = false;
+          hasCapture = false;
+          suppressClickUntil = 0;
+          pause();
+        });
+
+        root.addEventListener("pointermove", function (e) {
+          if (!isDragging || (pointerId !== null && e.pointerId !== pointerId)) return;
+          const dx = e.clientX - startX;
+          if (Math.abs(dx) > DRAG_THRESHOLD) {
+            didDrag = true;
+            if (!hasCapture && root.setPointerCapture) {
+              try {
+                root.setPointerCapture(pointerId);
+                hasCapture = true;
+              } catch (_) {}
+            }
+          }
+        });
+
+        function finishDrag(e) {
+          if (!isDragging || (pointerId !== null && e.pointerId !== pointerId)) return;
+          const dx = e.clientX - startX;
+          const dy = e.clientY - startY;
+          const isCancel = e.type === "pointercancel";
+
+          if (hasCapture && root.releasePointerCapture && pointerId !== null) {
+            try { root.releasePointerCapture(pointerId); } catch (_) {}
+          }
+
+          if (Math.abs(dx) > DRAG_THRESHOLD) {
+            didDrag = true;
+          }
+
+          isDragging = false;
+          hasCapture = false;
+          pointerId = null;
+
+          if (!isCancel && didDrag) {
+            suppressClickUntil = Date.now() + 400;
+            if (Math.abs(dx) > DRAG_THRESHOLD && Math.abs(dx) > Math.abs(dy)) {
+              if (dx < 0) {
+                next();
+              } else {
+                goTo(currentIndex - 1);
+              }
+            }
+          } else if (isCancel) {
+            suppressClickUntil = Date.now() + 400;
+          }
+
+          didDrag = false;
+          resume(RESUME_MS);
+        }
+
+        root.addEventListener("pointerup", finishDrag);
+        root.addEventListener("pointercancel", finishDrag);
+
+        if (motionQuery.addEventListener) {
+          motionQuery.addEventListener("change", function (e) {
+            prefersReducedMotion = e.matches;
+            if (prefersReducedMotion) {
+              pause();
+            } else {
+              resume(0);
+            }
+          });
+        }
+
+        goTo(0);
+        if (!prefersReducedMotion) {
+          resume(0);
+        } else {
+          pause();
+        }
+      })();
+
+      /* ============================================================
+         PIX COPIA E COLA (EMV BR CODE + CRC16-CCITT)
+      ============================================================ */
+      function emvField(id, value) {
+        return id + String(value.length).padStart(2, "0") + value;
+      }
+
+      function crc16CCITT(payload) {
+        let crc = 0xFFFF;
+        for (let i = 0; i < payload.length; i++) {
+          crc ^= payload.charCodeAt(i) << 8;
+          for (let b = 0; b < 8; b++) {
+            crc = (crc & 0x8000) ? ((crc << 1) ^ 0x1021) : (crc << 1);
+            crc &= 0xFFFF;
+          }
+        }
+        return crc.toString(16).toUpperCase().padStart(4, "0");
+      }
+
+      function buildPixPayload(chave, valor) {
+        const cleanKey = chave.trim();
+        const gui = emvField("00", "br.gov.bcb.pix");
+        const keyField = emvField("01", cleanKey);
+        const merchantAccount = emvField("26", gui + keyField);
+        const amountStr = Number(valor).toFixed(2);
+
+        const body =
+          emvField("00", "01") +
+          merchantAccount +
+          emvField("52", "0000") +
+          emvField("53", "986") +
+          emvField("54", amountStr) +
+          emvField("58", "BR") +
+          emvField("59", "FIADO SOB CONTROLE") +
+          emvField("60", "SAO PAULO") +
+          emvField("62", emvField("05", "FIADO")) +
+          "6304";
+
+        return body + crc16CCITT(body);
+      }
+
+      /* ============================================================
+         CALCULADORA DE FIADO ATRASADO (PÁGINA A)
+         Referência: R$ 150,00 + 2% (R$ 3,00) + 1% a.m. em 45 dias (R$ 2,25) = R$ 155,25
+      ============================================================ */
+      (function initFiadoCalculator() {
+        const form = document.getElementById("fiado-form");
+        if (!form) return;
+
+        const inputNome = document.getElementById("f-nome");
+        const inputValor = document.getElementById("f-valor");
+        const inputData = document.getElementById("f-data");
+        const inputMulta = document.getElementById("f-multa");
+        const inputJuros = document.getElementById("f-juros");
+        const inputPix = document.getElementById("f-pix");
+        const dataHint = document.getElementById("f-data-hint");
+        const errorBox = document.getElementById("fiado-error");
+
+        const resOriginal = document.getElementById("res-original");
+        const resDias = document.getElementById("res-dias");
+        const resMultaLabel = document.getElementById("res-multa-label");
+        const resMulta = document.getElementById("res-multa");
+        const resJurosLabel = document.getElementById("res-juros-label");
+        const resJuros = document.getElementById("res-juros");
+        const resTotal = document.getElementById("res-total");
+        const resMensagem = document.getElementById("res-mensagem");
+        const btnCopiarMsg = document.getElementById("btn-copiar-msg");
+        const btnWhatsApp = document.getElementById("btn-whatsapp");
+
+        const btnGerarPix = document.getElementById("btn-gerar-pix");
+        const pixOutput = document.getElementById("pix-output");
+        const pixCodeText = document.getElementById("pix-code-text");
+        const btnCopiarPix = document.getElementById("btn-copiar-pix");
+        const resultCard = document.getElementById("resultado");
+
+        const hoje = new Date();
+        hoje.setHours(0, 0, 0, 0);
+        const dataPadrao = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate() - 45);
+        inputData.value = toISODateLocal(dataPadrao);
+
+        let ultimoTotalFiado = 155.25;
+        let ultimaDataCompra = dataPadrao;
+        let ultimosDiasAtraso = 45;
+        let totalAlreadyAnimated = false;
+
+        function buildMessage(nomeCliente, total, dataCompra, diffDays, chavePix) {
+          const saudacao = nomeCliente
+            ? "Olá, " + nomeCliente + "! Tudo bem?"
+            : "Olá! Tudo bem?";
+
+          const valorFmt = formatDecimalBR(total);
+          const dataBR = formatDateBR(dataCompra);
+          const diasParte = diffDays === 1 ? "1 dia de atraso" : diffDays + " dias de atraso";
+
+          let msg =
+            saudacao +
+            "\n\nPassando para lembrar do valor de R$ " +
+            valorFmt +
+            ", que venceu em " +
+            dataBR +
+            " (" +
+            diasParte +
+            ").\n\nConsegue acertar hoje? Posso te passar a chave Pix para facilitar. Se estiver apertado, me chama que a gente combina. Obrigado!";
+
+          if (chavePix) {
+            msg += "\n\nChave Pix: " + chavePix;
+          }
+
+          return msg;
+        }
+
+        function syncPixVisibilityAndMessage() {
+          const nomeCliente = inputNome.value.trim();
+          const chavePix = inputPix.value.trim();
+
+          const msg = buildMessage(
+            nomeCliente,
+            ultimoTotalFiado,
+            ultimaDataCompra,
+            ultimosDiasAtraso,
+            chavePix
+          );
+          resMensagem.textContent = msg;
+          btnWhatsApp.href = "https://wa.me/?text=" + encodeURIComponent(msg);
+
+          if (chavePix) {
+            btnGerarPix.hidden = false;
+            if (!pixOutput.hidden) {
+              pixCodeText.textContent = buildPixPayload(chavePix, ultimoTotalFiado);
+            }
+          } else {
+            btnGerarPix.hidden = true;
+            pixOutput.hidden = true;
+            pixCodeText.textContent = "";
+          }
+        }
+
+        function calcular(shouldAnimateAndScroll) {
+          const valor = parseBRNumber(inputValor.value);
+          const multaPct = parseBRNumber(inputMulta.value || "0");
+          const jurosPct = parseBRNumber(inputJuros.value || "0");
+
+          if (!Number.isFinite(valor) || valor <= 0) {
+            errorBox.textContent = "Informe um valor de compra maior que zero.";
+            errorBox.hidden = false;
+            return;
+          }
+
+          if (!inputData.value) {
+            errorBox.textContent = "Escolha a data da compra.";
+            errorBox.hidden = false;
+            return;
+          }
+
+          if (!Number.isFinite(multaPct) || multaPct < 0 || !Number.isFinite(jurosPct) || jurosPct < 0) {
+            errorBox.textContent = "Multa e juros precisam ser zero ou maiores.";
+            errorBox.hidden = false;
+            return;
+          }
+
+          errorBox.hidden = true;
+
+          const parts = inputData.value.split("-").map(Number);
+          const dataCompra = new Date(parts[0], parts[1] - 1, parts[2]);
+          const todayLocal = new Date();
+          todayLocal.setHours(0, 0, 0, 0);
+
+          const diffDays = Math.max(0, Math.round((todayLocal.getTime() - dataCompra.getTime()) / 86400000));
+          const valorMulta = diffDays > 0 ? valor * (multaPct / 100) : 0;
+          const valorJuros = diffDays > 0 ? valor * (jurosPct / 100) * (diffDays / 30) : 0;
+          const total = valor + valorMulta + valorJuros;
+
+          ultimoTotalFiado = total;
+          ultimaDataCompra = dataCompra;
+          ultimosDiasAtraso = diffDays;
+
+          const diasTxt = diffDays === 1 ? "1 dia" : diffDays + " dias";
+          dataHint.textContent = diffDays > 0
+            ? "Calculado com " + diasTxt + " de atraso até hoje"
+            : "Compra na data de hoje (sem atraso)";
+
+          resOriginal.textContent = formatBRL(valor);
+          resDias.textContent = diasTxt;
+          resMultaLabel.textContent = "Multa (" + multaPct.toLocaleString("pt-BR") + "%)";
+          resMulta.textContent = formatBRL(valorMulta);
+          resJurosLabel.textContent = "Juros (" + jurosPct.toLocaleString("pt-BR") + "% a.m.)";
+          resJuros.textContent = formatBRL(valorJuros);
+
+          syncPixVisibilityAndMessage();
+
+          if (shouldAnimateAndScroll) {
+            totalAlreadyAnimated = true;
+            animateBRLCount(resTotal, total, 600);
+            if (resultCard && resultCard.scrollIntoView) {
+              resultCard.scrollIntoView({
+                behavior: prefersReducedMotion ? "auto" : "smooth",
+                block: "nearest"
+              });
+            }
+          } else {
+            resTotal.textContent = formatBRL(total);
+          }
+        }
+
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          calcular(true);
+        });
+
+        inputNome.addEventListener("input", syncPixVisibilityAndMessage);
+        inputPix.addEventListener("input", syncPixVisibilityAndMessage);
+
+        btnCopiarMsg.addEventListener("click", function () {
+          copyToClipboard(resMensagem.textContent || "", btnCopiarMsg, "Copiar mensagem", "Mensagem copiada");
+        });
+
+        btnGerarPix.addEventListener("click", function () {
+          const chave = inputPix.value.trim();
+          if (!chave) {
+            btnGerarPix.hidden = true;
+            pixOutput.hidden = true;
+            pixCodeText.textContent = "";
+            return;
+          }
+          pixCodeText.textContent = buildPixPayload(chave, ultimoTotalFiado);
+          pixOutput.hidden = false;
+        });
+
+        btnCopiarPix.addEventListener("click", function () {
+          if (!pixCodeText.textContent) return;
+          copyToClipboard(pixCodeText.textContent, btnCopiarPix, "Copiar código Pix", "Código Pix copiado");
+        });
+
+        calcular(false);
+
+        if (!prefersReducedMotion && "IntersectionObserver" in window && resTotal) {
+          const totalObserver = new IntersectionObserver(function (entries, obs) {
+            entries.forEach(function (entry) {
+              if (!entry.isIntersecting) return;
+              if (!totalAlreadyAnimated) {
+                totalAlreadyAnimated = true;
+                animateBRLCount(resTotal, ultimoTotalFiado, 600);
+              }
+              obs.unobserve(entry.target);
+            });
+          }, { threshold: 0.15 });
+          totalObserver.observe(resTotal);
+        }
+      })();
+
+      /* ============================================================
+         CALCULADORA DE MARGEM — PREÇO JUSTO (PÁGINA B)
+         Fórmula: Preço = custo / (1 - margem - taxas)
+         Referência: 35,00 / (1 - 0,25 - 0,05) = R$ 50,00 | Lucro = R$ 12,50
+      ============================================================ */
+      (function initMargemCalculator() {
+        const form = document.getElementById("margem-form");
+        if (!form) return;
+
+        const inputCusto = document.getElementById("m-custo");
+        const inputMargem = document.getElementById("m-margem");
+        const inputTaxas = document.getElementById("m-taxas");
+        const errorBox = document.getElementById("margem-error");
+
+        const resPreco = document.getElementById("m-res-preco");
+        const resLucro = document.getElementById("m-res-lucro");
+        const resTaxasLabel = document.getElementById("m-res-taxas-label");
+        const resTaxas = document.getElementById("m-res-taxas");
+        const resCusto = document.getElementById("m-res-custo");
+
+        function calcularMargem(animate) {
+          const custo = parseBRNumber(inputCusto.value);
+          const margemPct = parseBRNumber(inputMargem.value || "0");
+          const taxasPct = parseBRNumber(inputTaxas.value || "0");
+
+          if (!Number.isFinite(custo) || custo <= 0) {
+            errorBox.textContent = "Informe um custo maior que zero.";
+            errorBox.hidden = false;
+            return;
+          }
+
+          if (!Number.isFinite(margemPct) || margemPct < 0 || !Number.isFinite(taxasPct) || taxasPct < 0) {
+            errorBox.textContent = "Margem e taxas precisam ser zero ou maiores.";
+            errorBox.hidden = false;
+            return;
+          }
+
+          const fator = (100 - margemPct - taxasPct) / 100;
+          if (fator <= 0) {
+            errorBox.textContent = "A soma de margem e taxas precisa ficar abaixo de 100%.";
+            errorBox.hidden = false;
+            return;
+          }
+
+          errorBox.hidden = true;
+
+          const precoVenda = custo / fator;
+          const valorTaxas = precoVenda * (taxasPct / 100);
+          const lucro = precoVenda - custo - valorTaxas;
+
+          if (animate) {
+            animateBRLCount(resPreco, precoVenda, 600);
+          } else {
+            resPreco.textContent = formatBRL(precoVenda);
+          }
+
+          resLucro.textContent = formatBRL(lucro);
+          resTaxasLabel.textContent = "Taxas (" + taxasPct.toLocaleString("pt-BR") + "% sobre o preço)";
+          resTaxas.textContent = formatBRL(valorTaxas);
+          resCusto.textContent = formatBRL(custo);
+        }
+
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          calcularMargem(true);
+        });
+
+        calcularMargem(false);
+      })();
+
+      /* ============================================================
+         FADE-UP ÚNICO CONCEITO (IntersectionObserver threshold 0.15, uma vez)
+         Visível por padrão; animação apenas como realce ao observar,
+         com fallback após 1,2s e quando não houver IntersectionObserver.
+      ============================================================ */
+      (function initReveal() {
+        const revealEls = Array.from(document.querySelectorAll("[data-reveal]"));
+        if (!revealEls.length) return;
+
+        let observer = null;
+
+        function finalizeEl(el) {
+          el.classList.remove("reveal-animate");
+          el.classList.add("is-revealed");
+        }
+
+        function revealAll() {
+          if (observer) {
+            observer.disconnect();
+            observer = null;
+          }
+          revealEls.forEach(finalizeEl);
+        }
+
+        if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+          revealAll();
+          return;
+        }
+
+        const viewportH = window.innerHeight || document.documentElement.clientHeight || 0;
+        const pendingEls = [];
+
+        revealEls.forEach(function (el) {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < viewportH) {
+            finalizeEl(el);
+          } else {
+            pendingEls.push(el);
+          }
+        });
+
+        if (!pendingEls.length) return;
+
+        observer = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            const el = entry.target;
+            obs.unobserve(el);
+            if (el.classList.contains("is-revealed")) return;
+            el.classList.add("is-revealed", "reveal-animate");
+            el.addEventListener("animationend", function () {
+              el.classList.remove("reveal-animate");
+            }, { once: true });
+          });
+        }, { threshold: 0.15 });
+
+        pendingEls.forEach(function (el) {
+          observer.observe(el);
+        });
+
+        window.addEventListener("hashchange", revealAll, { once: true });
+        window.setTimeout(revealAll, 1200);
+      })();
+    })();
+    </script>
+</body>
+</html>
