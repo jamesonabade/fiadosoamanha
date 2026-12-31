@@ -523,13 +523,16 @@
       z-index: 5;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 0;
     }
 
     .carousel-dot {
       border: none;
       background-color: transparent;
-      padding: 8px 0;
+      flex: 0 0 auto;
+      min-width: 24px;
+      min-height: 24px;
+      padding: 8px 4px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
@@ -1725,6 +1728,7 @@
           }
           resumeTimer = window.setTimeout(function () {
             resumeTimer = null;
+            isFocused = false;
             startAutoplay();
           }, wait);
         }
@@ -1781,9 +1785,11 @@
           });
         });
 
-        root.addEventListener("mouseenter", function () {
-          isHovered = true;
-          pause();
+        root.addEventListener("mousemove", function () {
+          if (!isHovered) {
+            isHovered = true;
+            pause();
+          }
         });
 
         root.addEventListener("mouseleave", function () {
@@ -1791,9 +1797,12 @@
           resume(RESUME_MS);
         });
 
-        root.addEventListener("focusin", function () {
-          isFocused = true;
-          pause();
+        root.addEventListener("focusin", function (e) {
+          if (e.target.matches && e.target.matches(":focus-visible")) {
+            isFocused = true;
+            pause();
+            resume(RESUME_MS);
+          }
         });
 
         root.addEventListener("focusout", function (e) {
@@ -2317,5 +2326,31 @@
       })();
     })();
     </script>
+
+  <script>
+  (function(){
+    function track(name, params){
+      var payload=params||{};
+      payload.page_path=window.location.pathname;
+      if(typeof window.gtag==='function') window.gtag('event',name,payload);
+      else { window.dataLayer=window.dataLayer||[]; window.dataLayer.push({event:name,event_params:payload}); }
+    }
+    window.__trackCTA=track;
+    document.addEventListener('click',function(e){
+      var slide=e.target.closest('.carousel-slide');
+      if(slide){ var slides=Array.from(document.querySelectorAll('.carousel-slide')); track('clique_slide_carrossel',{slide:slides.indexOf(slide)+1,destino:slide.getAttribute('href')||''}); return; }
+      var offer=e.target.closest('a.btn-offer');
+      if(offer){ var href=offer.getAttribute('href')||''; var plano=href.indexOf('gchq0Ep')>-1?'essencial':href.indexOf('RryAnBT')>-1?'completo':href.indexOf('vbPoLLP')>-1?'premium':'desconhecido'; var valor=plano==='essencial'?9.9:plano==='completo'?14.9:plano==='premium'?29.9:0; track('clique_oferta_kiwify',{plano:plano,valor:valor,currency:'BRL'}); return; }
+      var hook=e.target.closest('.hook-card a');
+      if(hook){ track('clique_gancho',{origem:window.location.pathname,destino:hook.getAttribute('href')||''}); return; }
+      var id=e.target.closest('#btn-copiar-msg,#btn-whatsapp,#btn-gerar-pix,#btn-copiar-pix');
+      if(id){ var map={'btn-copiar-msg':'copiar_mensagem','btn-whatsapp':'enviar_whatsapp','btn-gerar-pix':'gerar_pix','btn-copiar-pix':'copiar_pix'}; track(map[id.id]); }
+    },true);
+    document.addEventListener('submit',function(e){
+      if(e.target.id==='fiado-form') track('calcular_fiado');
+      if(e.target.id==='margem-form') track('calcular_preco_justo');
+    },true);
+  })();
+  </script>
 </body>
 </html>
