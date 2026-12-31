@@ -1514,7 +1514,12 @@
           </div>
           <div class="page-body">
             <section class="info-section">
-              <form id="form-contato" novalidate>
+              <form id="form-contato" action="https://formsubmit.co/fiadosobcontrole@gmail.com" method="POST" novalidate>
+                <input type="hidden" name="_cc" value="jamesonabade@gmail.com" />
+                <input type="hidden" name="_subject" id="c-subject" value="Fale conosco Fiado sob controle" />
+                <input type="hidden" name="_template" value="table" />
+                <input type="hidden" name="_captcha" value="false" />
+                <input type="hidden" name="_next" value="https://fiadosobcontrole.jameson.tec.br/fale-conosco/?enviado=1" />
                 <div class="field-group">
                   <label class="field-label" for="c-nome">Seu nome</label>
                   <input class="field-input" id="c-nome" name="nome" type="text" placeholder="Ex.: Maria do mercadinho" autocomplete="name" required />
@@ -2492,49 +2497,23 @@
         status.textContent = msg;
         status.className = "contact-status " + (ok ? "is-ok" : "is-erro");
       }
+      if (new URLSearchParams(window.location.search).get("enviado") === "1") {
+        show("Mensagem enviada! A gente responde pelo contato que você informou.", true);
+        if (window.gtag) gtag("event", "enviar_fale_conosco");
+      }
       form.addEventListener("submit", function (ev) {
-        ev.preventDefault();
         var nome = document.getElementById("c-nome").value.trim();
         var contato = document.getElementById("c-contato").value.trim();
         var assunto = document.getElementById("c-assunto").value;
         var mensagem = document.getElementById("c-mensagem").value.trim();
         if (!nome || !contato || !mensagem) {
+          ev.preventDefault();
           show("Preencha seu nome, um contato para retorno e a mensagem.", false);
           return;
         }
+        document.getElementById("c-subject").value = "Fale conosco Fiado sob controle: " + assunto;
         btn.disabled = true;
         btn.textContent = "Enviando...";
-        fetch("https://formsubmit.co/ajax/fiadosobcontrole@gmail.com", {
-          method: "POST",
-          headers: { "Content-Type": "application/json", "Accept": "application/json" },
-          body: JSON.stringify({
-            nome: nome,
-            contato_para_retorno: contato,
-            assunto: assunto,
-            mensagem: mensagem,
-            _cc: "jamesonabade@gmail.com",
-            _subject: "Fale conosco Fiado sob controle: " + assunto,
-            _template: "table",
-            _captcha: "false",
-            _honey: document.getElementById("c-honey").value
-          })
-        }).then(function (r) { return r.json().catch(function () { return {}; }); })
-          .then(function (data) {
-            if (data && (data.success === "true" || data.success === true)) {
-              form.reset();
-              show("Mensagem enviada! A gente responde pelo contato que você informou.", true);
-              if (window.gtag) gtag("event", "enviar_fale_conosco", { assunto: assunto });
-            } else {
-              show("Não conseguimos enviar agora. Tente de novo ou escreva direto para fiadosobcontrole@gmail.com.", false);
-            }
-          })
-          .catch(function () {
-            show("Não conseguimos enviar agora. Tente de novo ou escreva direto para fiadosobcontrole@gmail.com.", false);
-          })
-          .finally(function () {
-            btn.disabled = false;
-            btn.textContent = "Enviar mensagem";
-          });
       });
     })();
   </script>
