@@ -1,6 +1,7 @@
 FROM nginx:alpine
 COPY nginx.conf /etc/nginx/conf.d/default.conf
-COPY index.html robots.txt sitemap.xml /usr/share/nginx/html/
+COPY index.html robots.txt sitemap.xml favicon.svg /usr/share/nginx/html/
+COPY favicon-32.png.b64 apple-touch-icon.png.b64 favicon.ico.b64 /tmp/favicon/
 COPY preco-justo /usr/share/nginx/html/preco-justo/
 COPY fiado-sob-controle /usr/share/nginx/html/fiado-sob-controle/
 COPY ajuda /usr/share/nginx/html/ajuda/
@@ -16,3 +17,6 @@ RUN mkdir -p /usr/share/nginx/html/carrossel \
          base64 -d "$f" > "/usr/share/nginx/html/carrossel/$(basename "$f" .b64)"; \
        done \
     && rm -rf /tmp/carrossel
+RUN for f in /tmp/favicon/*.b64; do \
+      base64 -d "$f" > "/usr/share/nginx/html/$(basename "$f" .b64)"; \
+    done && rm -rf /tmp/favicon
