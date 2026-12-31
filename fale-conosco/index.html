@@ -2513,7 +2513,6 @@
           email: contato.indexOf("@") > -1 ? contato : "fiadosobcontrole@gmail.com",
           subject: "Fale conosco — Fiado sob controle: " + assunto,
           from_name: "Site Fiado sob controle",
-          ccemail: "jamesonabade@gmail.com",
           message: "Assunto: " + assunto + "\nNome: " + nome + "\nContato para retorno: " + contato + "\n\n" + mensagem,
           botcheck: false
         };
@@ -2527,10 +2526,12 @@
             form.reset();
             if (window.gtag) gtag("event", "enviar_fale_conosco");
           } else {
-            show("Não conseguimos enviar agora. Tente de novo ou escreva direto para fiadosobcontrole@gmail.com.", false);
+            var detalhe = data && data.message ? " (" + data.message + ")" : "";
+            show("Não conseguimos enviar agora" + detalhe + ". Tente de novo ou escreva direto para fiadosobcontrole@gmail.com.", false);
           }
-        }).catch(function () {
-          show("Não conseguimos enviar agora. Tente de novo ou escreva direto para fiadosobcontrole@gmail.com.", false);
+        }).catch(function (err) {
+          var detalhe = err && err.message ? " (" + err.message + ")" : "";
+          show("Não conseguimos enviar agora" + detalhe + ". Tente de novo ou escreva direto para fiadosobcontrole@gmail.com.", false);
         }).finally(function () {
           btn.disabled = false;
           btn.textContent = "Enviar mensagem";
