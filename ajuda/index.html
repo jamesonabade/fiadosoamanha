@@ -1408,6 +1408,12 @@
       .site-footer-inner { flex-direction: row; align-items: center; justify-content: space-between; gap: 16px; }
       .offers-section { grid-template-columns: repeat(3, 1fr); }
     }
+
+    .carousel-caption { background: linear-gradient(to top, rgba(16,30,20,0.88) 0%, rgba(16,30,20,0.55) 70%, rgba(16,30,20,0) 100%); padding-top: 36px; }
+    @media (min-width: 1024px) {
+      .page-body > [aria-labelledby="titulo-passos-b"],
+      .page-body > [aria-labelledby="titulo-exemplo-b"] { grid-column: 2; }
+    }
   </style>
 </head>
 <body>
