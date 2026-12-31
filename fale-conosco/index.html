@@ -1514,12 +1514,8 @@
           </div>
           <div class="page-body">
             <section class="info-section">
-              <form id="form-contato" action="https://formsubmit.co/fiadosobcontrole@gmail.com" method="POST" novalidate>
-                <input type="hidden" name="_cc" value="jamesonabade@gmail.com" />
-                <input type="hidden" name="_subject" id="c-subject" value="Fale conosco Fiado sob controle" />
-                <input type="hidden" name="_template" value="table" />
-                <input type="hidden" name="_captcha" value="false" />
-                <input type="hidden" name="_next" value="https://fiadosobcontrole.jameson.tec.br/fale-conosco/?enviado=1" />
+              <form id="form-contato" action="https://api.web3forms.com/submit" method="POST" novalidate>
+                <input type="hidden" name="access_key" value="1557ebe3-1169-45ca-8b13-e32943675648" />
                 <div class="field-group">
                   <label class="field-label" for="c-nome">Seu nome</label>
                   <input class="field-input" id="c-nome" name="nome" type="text" placeholder="Ex.: Maria do mercadinho" autocomplete="name" required />
@@ -1542,7 +1538,7 @@
                   <label class="field-label" for="c-mensagem">Mensagem</label>
                   <textarea class="field-input contact-textarea" id="c-mensagem" name="mensagem" rows="6" placeholder="Conte o que aconteceu ou qual é a dúvida..." required></textarea>
                 </div>
-                <input type="text" name="_honey" id="c-honey" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true" />
+                <input type="checkbox" name="botcheck" id="c-honey" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true" />
                 <button class="btn btn-primary contact-submit" type="submit" id="c-enviar">Enviar mensagem</button>
                 <p class="contact-status" id="c-status" role="status" aria-live="polite"></p>
                 <p class="t-body contact-fallback">Prefere e-mail direto? Escreva para <a class="inline-mail" href="mailto:fiadosobcontrole@gmail.com">fiadosobcontrole@gmail.com</a>.</p>
@@ -2497,23 +2493,48 @@
         status.textContent = msg;
         status.className = "contact-status " + (ok ? "is-ok" : "is-erro");
       }
-      if (new URLSearchParams(window.location.search).get("enviado") === "1") {
-        show("Mensagem enviada! A gente responde pelo contato que você informou.", true);
-        if (window.gtag) gtag("event", "enviar_fale_conosco");
-      }
       form.addEventListener("submit", function (ev) {
+        ev.preventDefault();
         var nome = document.getElementById("c-nome").value.trim();
         var contato = document.getElementById("c-contato").value.trim();
         var assunto = document.getElementById("c-assunto").value;
         var mensagem = document.getElementById("c-mensagem").value.trim();
         if (!nome || !contato || !mensagem) {
-          ev.preventDefault();
           show("Preencha seu nome, um contato para retorno e a mensagem.", false);
           return;
         }
-        document.getElementById("c-subject").value = "Fale conosco Fiado sob controle: " + assunto;
+        if (document.getElementById("c-honey").checked) return;
         btn.disabled = true;
         btn.textContent = "Enviando...";
+        show("", true);
+        var payload = {
+          access_key: "1557ebe3-1169-45ca-8b13-e32943675648",
+          name: nome,
+          email: contato.indexOf("@") > -1 ? contato : "fiadosobcontrole@gmail.com",
+          subject: "Fale conosco — Fiado sob controle: " + assunto,
+          from_name: "Site Fiado sob controle",
+          ccemail: "jamesonabade@gmail.com",
+          message: "Assunto: " + assunto + "\nNome: " + nome + "\nContato para retorno: " + contato + "\n\n" + mensagem,
+          botcheck: false
+        };
+        fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify(payload)
+        }).then(function (r) { return r.json(); }).then(function (data) {
+          if (data && data.success) {
+            show("Mensagem enviada! A gente responde pelo contato que você informou.", true);
+            form.reset();
+            if (window.gtag) gtag("event", "enviar_fale_conosco");
+          } else {
+            show("Não conseguimos enviar agora. Tente de novo ou escreva direto para fiadosobcontrole@gmail.com.", false);
+          }
+        }).catch(function () {
+          show("Não conseguimos enviar agora. Tente de novo ou escreva direto para fiadosobcontrole@gmail.com.", false);
+        }).finally(function () {
+          btn.disabled = false;
+          btn.textContent = "Enviar mensagem";
+        });
       });
     })();
   </script>
