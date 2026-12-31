@@ -7,6 +7,7 @@ COPY ajuda /usr/share/nginx/html/ajuda/
 COPY sobre /usr/share/nginx/html/sobre/
 COPY privacidade /usr/share/nginx/html/privacidade/
 COPY termos /usr/share/nginx/html/termos/
+COPY fale-conosco /usr/share/nginx/html/fale-conosco/
 COPY margem /usr/share/nginx/html/margem/
 # Imagens viajam como texto (.jpg.b64) no snapshot e sao decodificadas no build
 COPY carrossel /tmp/carrossel/
