@@ -1429,6 +1429,29 @@
     .site-footer-inner { box-sizing: border-box; padding: 0 4px; flex-wrap: wrap; }
     .site-footer-inner > * { min-width: 0; }
     body { overflow-x: hidden; }
+    /* ALINHAMENTO DESKTOP + CARROSSEL 31/12 (print do Jameson) */
+    .side-stack { display: flex; flex-direction: column; gap: 28px; min-width: 0; }
+    @media (min-width: 1024px) {
+      .page-body > .side-stack { grid-column: 2; }
+      .page-body > .info-section { grid-column: 1 / -1; }
+      /* Carrossel desktop: painel de texto à esquerda, imagem à direita sem esticar */
+      .carousel { width: auto; height: 380px; margin: 24px 24px 0; border-radius: 24px; background: var(--green-dark); }
+      .carousel-track, .carousel-slide { height: 380px; }
+      .carousel-slide { background: var(--green-dark); }
+      .carousel-img { width: 56%; height: 380px; justify-self: end; object-fit: cover; object-position: center 30%; }
+      .carousel-fallback { width: 56%; height: 380px; justify-self: end; }
+      .carousel-gradient { width: 56%; height: 100%; justify-self: end; background: linear-gradient(to right, var(--green-dark) 0%, rgba(22,97,56,0.55) 18%, rgba(22,97,56,0) 42%), linear-gradient(to top, rgba(16,30,20,0.45) 0%, rgba(16,30,20,0) 42%); }
+      .carousel-caption { background: none; left: 0; right: auto; bottom: auto; top: 50%; transform: translateY(-50%); width: 43%; padding: 0 12px 0 44px; }
+      .carousel-title { font-size: 34px; }
+      .carousel-desc { font-size: 16px; max-width: 34ch; }
+      .carousel-arrow { top: 50%; }
+      .carousel-dots { left: 40px; bottom: 22px; }
+      .carousel-hint { right: 24px; bottom: 24px; }
+      .carousel-slide.is-active .carousel-img { animation: none; }
+      body.page-planilha .page-body > .hook-card--minor { grid-column: 1 / -1; }
+      body.page-planilha .hook-card--minor .stack-12 { flex-direction: row; }
+      body.page-planilha .hook-card--minor .stack-12 .btn { flex: 1; }
+    }
   </style>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de fiado", "url": "https://fiadosobcontrole.jameson.tec.br/", "description": "Calculadora gratuita de fiado atrasado com multa, juros e mensagem pronta de cobrança.", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "pt-BR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Como cobrar fiado atrasado sem constranger o cliente?", "acceptedAnswer": {"@type": "Answer", "text": "Calcule o valor com multa e juros, envie uma mensagem curta e educada lembrando o vencimento e ofereça a chave Pix. A calculadora acima já gera essa mensagem pronta para o WhatsApp."}}, {"@type": "Question", "name": "Quanto cobrar de juros no fiado?", "acceptedAnswer": {"@type": "Answer", "text": "O combinado com o cliente é o que vale. Um padrão comum no comércio é multa de 2% uma única vez e juros de 1% ao mês sobre o valor da compra, proporcional aos dias de atraso."}}, {"@type": "Question", "name": "Existe mensagem pronta para cobrar fiado no WhatsApp?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Depois de calcular, a página gera um texto educado com nome do cliente, valor, data de vencimento e dias de atraso, pronto para copiar ou enviar no WhatsApp, com a chave Pix se você preencher."}}, {"@type": "Question", "name": "Posso cobrar multa e juros no fiado?", "acceptedAnswer": {"@type": "Answer", "text": "Pode, desde que tenha sido combinado com o cliente na hora da venda. Para venda ao consumidor, a multa por atraso é limitada a 2% do valor. Os juros mais comuns no comércio são de 1% ao mês, proporcionais aos dias de atraso."}}, {"@type": "Question", "name": "E se o cliente não pagar o fiado?", "acceptedAnswer": {"@type": "Answer", "text": "Comece com a cobrança educada e ofereça dividir o valor em partes — quem está apertado costuma aceitar um combinado. Guarde o registro da compra (data, item e valor) e evite vender fiado de novo para quem está em atraso."}}, {"@type": "Question", "name": "A calculadora guarda os dados que eu digito?", "acceptedAnswer": {"@type": "Answer", "text": "Não. A conta é feita no seu próprio celular ou computador. Nome, valor e chave Pix não são enviados para nenhum servidor."}}]}]</script>
 </head>

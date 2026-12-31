@@ -1429,6 +1429,29 @@
     .site-footer-inner { box-sizing: border-box; padding: 0 4px; flex-wrap: wrap; }
     .site-footer-inner > * { min-width: 0; }
     body { overflow-x: hidden; }
+    /* ALINHAMENTO DESKTOP + CARROSSEL 31/12 (print do Jameson) */
+    .side-stack { display: flex; flex-direction: column; gap: 28px; min-width: 0; }
+    @media (min-width: 1024px) {
+      .page-body > .side-stack { grid-column: 2; }
+      .page-body > .info-section { grid-column: 1 / -1; }
+      /* Carrossel desktop: painel de texto à esquerda, imagem à direita sem esticar */
+      .carousel { width: auto; height: 380px; margin: 24px 24px 0; border-radius: 24px; background: var(--green-dark); }
+      .carousel-track, .carousel-slide { height: 380px; }
+      .carousel-slide { background: var(--green-dark); }
+      .carousel-img { width: 56%; height: 380px; justify-self: end; object-fit: cover; object-position: center 30%; }
+      .carousel-fallback { width: 56%; height: 380px; justify-self: end; }
+      .carousel-gradient { width: 56%; height: 100%; justify-self: end; background: linear-gradient(to right, var(--green-dark) 0%, rgba(22,97,56,0.55) 18%, rgba(22,97,56,0) 42%), linear-gradient(to top, rgba(16,30,20,0.45) 0%, rgba(16,30,20,0) 42%); }
+      .carousel-caption { background: none; left: 0; right: auto; bottom: auto; top: 50%; transform: translateY(-50%); width: 43%; padding: 0 12px 0 44px; }
+      .carousel-title { font-size: 34px; }
+      .carousel-desc { font-size: 16px; max-width: 34ch; }
+      .carousel-arrow { top: 50%; }
+      .carousel-dots { left: 40px; bottom: 22px; }
+      .carousel-hint { right: 24px; bottom: 24px; }
+      .carousel-slide.is-active .carousel-img { animation: none; }
+      body.page-planilha .page-body > .hook-card--minor { grid-column: 1 / -1; }
+      body.page-planilha .hook-card--minor .stack-12 { flex-direction: row; }
+      body.page-planilha .hook-card--minor .stack-12 .btn { flex: 1; }
+    }
   </style>
 </head>
 <body>
